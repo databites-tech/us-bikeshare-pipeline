@@ -2049,7 +2049,7 @@ new_york:4348.07,new_york,New York,Carroll St & Columbia St,40.6830456,-74.00348
 new_york:4354.05,new_york,New York,S Portland Ave & Hanson Pl,40.68539567,-73.97431458,27.0,32912,152,30523,grew,5.106,-22.602
 new_york:4354.07,new_york,New York,Atlantic Ave & Fort Greene Pl,40.68382604,-73.97632328,53.0,44250,-157,46317,shrank,4.937,-22.777
 new_york:4357.01,new_york,New York,Moffat St & Bushwick,40.68458,-73.90925,18.0,8131,24,6110,grew,10.578,-22.693
-new_york:4362.04,new_york,New York,Pacific St & Nevins St,40.6853761,-73.98302136,17.0,22878,110,21861,grew,4.373,-22.605
+new_york:4362.04,new_york,New York,Pacific St & Nevins St,40.6853761,-73.98302136,18.0,22878,110,21861,grew,4.373,-22.605
 new_york:4366.01,new_york,New York,Halsey St & Broadway,40.68565,-73.91564,20.0,6814,-74,6318,grew,10.04,-22.574
 new_york:4366.10,new_york,New York,Decatur St & Saratoga Ave,40.68332,-73.91711,21.0,6532,-1422,5404,grew,9.917,-22.833
 new_york:4368.05,new_york,New York,Monroe St & Bedford Ave,40.6851443,-73.95380904,23.0,39900,-37,38239,grew,6.83,-22.63
@@ -2324,7 +2324,7 @@ new_york:5082.08,new_york,New York,Jefferson St & Cypress Ave,40.70907,-73.92157
 new_york:5084.03,new_york,New York,Division Ave & Marcy Ave,40.70708701,-73.95796783,33.0,8371,-75,7861,grew,6.48,-20.195
 new_york:5090.06,new_york,New York,Harrison Pl & Porter Ave,40.70686,-73.92851,20.0,7409,44,8541,shrank,8.958,-20.22
 new_york:5093.01,new_york,New York,Bedford Ave & S 9 St,40.70853074,-73.96408963,23.0,14971,91,13308,grew,5.966,-20.034
-new_york:5096.12,new_york,New York,Peck Slip & South St,40.7075188830923,-74.00108054280281,44.0,28462,257,31759,shrank,2.855,-20.147
+new_york:5096.12,new_york,New York,Peck Slip & South St,40.7075188830923,-74.00108054280281,45.0,28462,257,31759,shrank,2.855,-20.147
 new_york:5097.02,new_york,New York,60 Pl & Linden St,40.70886,-73.90182,21.0,4583,-92,4536,grew,11.203,-19.998
 new_york:5099.02,new_york,New York,Waterbury St & Stagg St,40.71019,-73.93734,23.0,17729,-127,16097,grew,8.215,-19.85
 new_york:5099.03,new_york,New York,White St & Johnson Ave,40.707174,-73.93581,23.0,5187,139,5774,shrank,8.344,-20.185
@@ -2852,7 +2852,7 @@ new_york:6231.01,new_york,New York,46 Ave & Junction Blvd,40.74399,-73.86781,19.
 new_york:6233.04,new_york,New York,Pier 61 at Chelsea Piers,40.746872,-74.00821,43.0,156372,165,148903,grew,2.255,-15.779
 new_york:6233.05,new_york,New York,W 16 St & The High Line,40.74334935,-74.00681753,0.0,56558,0,63782,shrank,2.372,-16.17
 new_york:6233.10,new_york,New York,10 Ave & W 18 St,40.744495,-74.00656,78.0,10058,95,0,new,2.394,-16.042
-new_york:6233.11,new_york,New York,W 19 St & 11 Ave,40.74598211712387,-74.00784343705081,34.0,11524,8,0,new,2.286,-15.877
+new_york:6233.11,new_york,New York,W 19 St & 11 Ave,40.74598211712387,-74.00784343705081,61.0,11524,8,0,new,2.286,-15.877
 new_york:6234.03,new_york,New York,Woodside Ave & Roosevelt Ave,40.74549,-73.90605,19.0,6336,39,6895,shrank,10.847,-15.932
 new_york:6234.04,new_york,New York,Woodside Ave & 60 St,40.74521,-73.90462,21.0,7298,-54,3117,grew,10.967,-15.963
 new_york:6237.01,new_york,New York,47 Ave & Skillman Ave,40.7437524099784,-73.94176483154297,19.0,2372,29,1964,grew,7.843,-16.125
@@ -3380,7 +3380,7 @@ new_york:7514.06,new_york,New York,Icahn Stadium Plaza,40.79322,-73.92396,19.0,1
 new_york:7520.07,new_york,New York,Columbus Ave & W 95 St,40.7919557,-73.968087,39.0,60413,-273,62325,shrank,5.629,-10.774
 new_york:7522.02,new_york,New York,1 Ave & E 110 St,40.7923272,-73.9383,25.0,24528,197,26094,shrank,8.135,-10.733
 new_york:7524.09,new_york,New York,West End Ave & W 94 St,40.7941654,-73.974124,31.0,26636,-325,31135,shrank,5.122,-10.529
-new_york:7524.16,new_york,New York,Riverside Dr & W 91 St,40.79313480986663,-73.97700369358063,20.0,24953,-608,25307,shrank,4.879,-10.643
+new_york:7524.16,new_york,New York,Riverside Dr & W 91 St,40.79313480986663,-73.97700369358063,59.0,24953,-608,25307,shrank,4.879,-10.643
 new_york:7528.31,new_york,New York,E 106 St & Madison Ave,40.7934337,-73.94945003,25.0,19459,25,20325,shrank,7.197,-10.61
 new_york:7538.14,new_york,New York,W 100 St & Manhattan Ave,40.795,-73.9645,39.0,33087,48,33208,shrank,5.931,-10.436
 new_york:7538.18,new_york,New York,Central Park W & W 97 St,40.79249519495111,-73.96417066463071,53.0,47521,-199,50381,shrank,5.959,-10.714
