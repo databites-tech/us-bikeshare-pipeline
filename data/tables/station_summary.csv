@@ -1400,7 +1400,7 @@ chicago:CHI02189,chicago,Chicago,Milwaukee Ave & Wolfram St,41.93301,-87.71428,1
 chicago:CHI02190,chicago,Chicago,Monticello Ave & Diversey Ave,41.93172,-87.71846,15.0,1331,-111,0,new,5.438,-13.964
 chicago:CHI02191,chicago,Chicago,Drake Ave & Armitage Ave,41.91749,-87.71524,15.0,1608,-144,0,new,5.704,-15.544
 chicago:CHI02192,chicago,Chicago,Kimball Ave & Wrightwood Ave,41.92837,-87.71244,15.0,2147,-183,0,new,5.935,-14.336
-chicago:CHI02193,chicago,Chicago,Riverside Plaza & Adams St,41.87926,-87.63879,24.0,9438,-255,0,new,12.02,-19.787
+chicago:CHI02193,chicago,Chicago,Riverside Plaza & Adams St,41.87926,-87.63879,23.0,9438,-255,0,new,12.02,-19.787
 chicago:CHI02196,chicago,Chicago,Clinton St & Washington Blvd 2,41.88338,-87.64117,32.0,24676,7,0,new,11.823,-19.33
 chicago:CHI02198,chicago,Chicago,St Louis Ave & Armitage Ave,41.91717,-87.71358,15.0,752,-41,0,new,5.841,-15.579
 chicago:CHI02207,chicago,Chicago,Sheffield Ave & School St,41.94236,-87.65427,15.0,4512,-104,0,new,10.741,-12.783
@@ -2570,7 +2570,7 @@ new_york:5614.03,new_york,New York,113 St & Jewel Ave,40.72521,-73.83928,12.0,32
 new_york:5616.01,new_york,New York,E 9 St & Ave C,40.72521311,-73.97768752,50.0,47571,-149,40573,grew,4.822,-18.183
 new_york:5616.08,new_york,New York,E 12 St & Ave C,40.727243,-73.976831,41.0,30169,-51,35423,shrank,4.894,-17.957
 new_york:5623.03,new_york,New York,Nassau Ave & Newell St,40.724812564400175,-73.94752621650696,51.0,39844,463,40435,shrank,7.359,-18.227
-new_york:5626.06,new_york,New York,E 5 St & Ave A,40.72479007746337,-73.98430064320564,48.0,59312,28,58083,grew,4.266,-18.23
+new_york:5626.06,new_york,New York,E 5 St & Ave A,40.72479007746337,-73.98430064320564,47.0,59312,28,58083,grew,4.266,-18.23
 new_york:5626.07,new_york,New York,E 7 St & Ave A,40.72621788,-73.98379855,45.0,78604,-120,78821,shrank,4.308,-18.071
 new_york:5626.13,new_york,New York,St Marks Pl & 1 Ave,40.72779126,-73.98564945,69.0,60464,129,71926,shrank,4.152,-17.897
 new_york:5626.15,new_york,New York,1 Ave & E 6 St,40.72633085971696,-73.98616880178452,94.0,66310,-662,76220,shrank,4.109,-18.059
@@ -4093,7 +4093,7 @@ san_francisco:OK-K5-1,san_francisco,San Francisco,Telegraph Ave at 19th St,37.80
 san_francisco:OK-K5-2,san_francisco,San Francisco,19th Street BART,37.809368612134854,-122.26795077323914,31.0,10614,146,7551,grew,21.186,-7.816
 san_francisco:OK-K6,san_francisco,San Francisco,Webster St at 19th St,37.80696976095594,-122.26658821105957,27.0,2924,95,2102,grew,21.305,-8.082
 san_francisco:OK-K7,san_francisco,San Francisco,Madison St at 17th St,37.804036784023594,-122.26240932941435,19.0,3355,-75,2828,grew,21.672,-8.408
-san_francisco:OK-K9,san_francisco,San Francisco,2nd Ave at E 18th St,37.800213566969795,-122.25381016731262,35.0,3395,334,3847,shrank,22.426,-8.832
+san_francisco:OK-K9,san_francisco,San Francisco,2nd Ave at E 18th St,37.800213566969795,-122.25381016731262,34.0,3395,334,3847,shrank,22.426,-8.832
 san_francisco:OK-K9-2,san_francisco,San Francisco,E 18th St at 4th Ave,37.79920674125079,-122.25129128429244,15.0,1595,-2,0,new,22.647,-8.944
 san_francisco:OK-L0,san_francisco,San Francisco,Willow Park,37.81236254956572,-122.29609629373002,23.0,1866,-33,518,grew,18.716,-7.483
 san_francisco:OK-L1,san_francisco,San Francisco,14th St at Mandela Pkwy,37.8107432,-122.2914153,15.0,1222,-166,1284,shrank,19.127,-7.663
@@ -4233,7 +4233,7 @@ san_francisco:SF-G11,san_francisco,San Francisco,9th Ave at Geary Blvd,37.781840
 san_francisco:SF-G12,san_francisco,San Francisco,7th Ave at Clement St,37.78243851977672,-122.4653774499893,24.0,13413,542,9683,grew,3.865,-10.805
 san_francisco:SF-G13,san_francisco,San Francisco,Arguello Blvd at Geary Blvd,37.78146761537824,-122.45880603790283,19.0,11709,378,9537,grew,4.441,-10.913
 san_francisco:SF-G17,san_francisco,San Francisco,Post St at Baker St,37.783973,-122.442878,27.0,10392,-1938,5366,grew,5.839,-10.635
-san_francisco:SF-G18,san_francisco,San Francisco,Post St at Divisadero St,37.784419,-122.439361,30.0,12683,-1301,8817,grew,6.147,-10.585
+san_francisco:SF-G18,san_francisco,San Francisco,Post St at Divisadero St,37.784419,-122.439361,31.0,12683,-1301,8817,grew,6.147,-10.585
 san_francisco:SF-G19,san_francisco,San Francisco,Raymond Kimbell Playground,37.78381270927812,-122.43455886840819,31.0,20940,-124,14563,grew,6.569,-10.653
 san_francisco:SF-G20,san_francisco,San Francisco,Post St at Webster St,37.78539004090868,-122.43177297982335,31.0,24595,-69,18321,grew,6.813,-10.477
 san_francisco:SF-G20-1,san_francisco,San Francisco,Post St at Laguna St,37.785889,-122.427952,,207,-3,461,shrank,7.148,-10.422
