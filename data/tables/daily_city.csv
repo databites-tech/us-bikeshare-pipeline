@@ -2916,6 +2916,126 @@ boston,Boston,2026-10-31,Weekends,Casual riders,Classic,4560,12.1,0.0
 boston,Boston,2026-10-31,Weekends,Casual riders,Electric,2802,12.1,0.0
 boston,Boston,2026-10-31,Weekends,Members,Classic,5712,12.1,0.0
 boston,Boston,2026-10-31,Weekends,Members,Electric,4888,12.1,0.0
+boston,Boston,2026-11-01,Weekends,Casual riders,Classic,4036,14.0,0.0
+boston,Boston,2026-11-01,Weekends,Casual riders,Electric,2311,14.0,0.0
+boston,Boston,2026-11-01,Weekends,Members,Classic,5229,14.0,0.0
+boston,Boston,2026-11-01,Weekends,Members,Electric,4432,14.0,0.0
+boston,Boston,2026-11-02,Weekdays,Casual riders,Classic,2201,20.9,0.0
+boston,Boston,2026-11-02,Weekdays,Casual riders,Electric,1593,20.9,0.0
+boston,Boston,2026-11-02,Weekdays,Members,Classic,7700,20.9,0.0
+boston,Boston,2026-11-02,Weekdays,Members,Electric,5922,20.9,0.0
+boston,Boston,2026-11-03,Weekdays,Casual riders,Classic,2589,22.2,0.3
+boston,Boston,2026-11-03,Weekdays,Casual riders,Electric,1860,22.2,0.3
+boston,Boston,2026-11-03,Weekdays,Members,Classic,8418,22.2,0.3
+boston,Boston,2026-11-03,Weekdays,Members,Electric,6862,22.2,0.3
+boston,Boston,2026-11-04,Weekdays,Casual riders,Classic,2768,24.0,0.0
+boston,Boston,2026-11-04,Weekdays,Casual riders,Electric,1876,24.0,0.0
+boston,Boston,2026-11-04,Weekdays,Members,Classic,8800,24.0,0.0
+boston,Boston,2026-11-04,Weekdays,Members,Electric,6871,24.0,0.0
+boston,Boston,2026-11-05,Weekdays,Casual riders,Classic,2898,23.3,0.7
+boston,Boston,2026-11-05,Weekdays,Casual riders,Electric,2075,23.3,0.7
+boston,Boston,2026-11-05,Weekdays,Members,Classic,8366,23.3,0.7
+boston,Boston,2026-11-05,Weekdays,Members,Electric,7070,23.3,0.7
+boston,Boston,2026-11-06,Weekdays,Casual riders,Classic,883,19.3,50.3
+boston,Boston,2026-11-06,Weekdays,Casual riders,Electric,912,19.3,50.3
+boston,Boston,2026-11-06,Weekdays,Members,Classic,3205,19.3,50.3
+boston,Boston,2026-11-06,Weekdays,Members,Electric,3545,19.3,50.3
+boston,Boston,2026-11-07,Weekends,Casual riders,Classic,1698,16.1,18.1
+boston,Boston,2026-11-07,Weekends,Casual riders,Electric,1497,16.1,18.1
+boston,Boston,2026-11-07,Weekends,Members,Classic,2972,16.1,18.1
+boston,Boston,2026-11-07,Weekends,Members,Electric,3343,16.1,18.1
+boston,Boston,2026-11-08,Weekends,Casual riders,Classic,2790,14.1,4.2
+boston,Boston,2026-11-08,Weekends,Casual riders,Electric,2121,14.1,4.2
+boston,Boston,2026-11-08,Weekends,Members,Classic,4657,14.1,4.2
+boston,Boston,2026-11-08,Weekends,Members,Electric,4488,14.1,4.2
+boston,Boston,2026-11-09,Weekdays,Casual riders,Classic,1853,14.2,2.0
+boston,Boston,2026-11-09,Weekdays,Casual riders,Electric,1727,14.2,2.0
+boston,Boston,2026-11-09,Weekdays,Members,Classic,6505,14.2,2.0
+boston,Boston,2026-11-09,Weekdays,Members,Electric,6488,14.2,2.0
+boston,Boston,2026-11-10,Weekdays,Casual riders,Classic,2160,13.1,0.0
+boston,Boston,2026-11-10,Weekdays,Casual riders,Electric,2023,13.1,0.0
+boston,Boston,2026-11-10,Weekdays,Members,Classic,7279,13.1,0.0
+boston,Boston,2026-11-10,Weekdays,Members,Electric,7209,13.1,0.0
+boston,Boston,2026-11-11,Weekdays,Casual riders,Classic,2664,13.1,0.0
+boston,Boston,2026-11-11,Weekdays,Casual riders,Electric,2288,13.1,0.0
+boston,Boston,2026-11-11,Weekdays,Members,Classic,6592,13.1,0.0
+boston,Boston,2026-11-11,Weekdays,Members,Electric,6516,13.1,0.0
+boston,Boston,2026-11-12,Weekdays,Casual riders,Classic,1750,11.9,7.0
+boston,Boston,2026-11-12,Weekdays,Casual riders,Electric,1910,11.9,7.0
+boston,Boston,2026-11-12,Weekdays,Members,Classic,6401,11.9,7.0
+boston,Boston,2026-11-12,Weekdays,Members,Electric,6674,11.9,7.0
+boston,Boston,2026-11-13,Weekdays,Casual riders,Classic,1517,7.6,11.6
+boston,Boston,2026-11-13,Weekdays,Casual riders,Electric,1638,7.6,11.6
+boston,Boston,2026-11-13,Weekdays,Members,Classic,4274,7.6,11.6
+boston,Boston,2026-11-13,Weekdays,Members,Electric,5192,7.6,11.6
+boston,Boston,2026-11-14,Weekends,Casual riders,Classic,2218,6.7,0.0
+boston,Boston,2026-11-14,Weekends,Casual riders,Electric,1943,6.7,0.0
+boston,Boston,2026-11-14,Weekends,Members,Classic,4189,6.7,0.0
+boston,Boston,2026-11-14,Weekends,Members,Electric,4322,6.7,0.0
+boston,Boston,2026-11-15,Weekends,Casual riders,Classic,1877,9.4,0.0
+boston,Boston,2026-11-15,Weekends,Casual riders,Electric,1762,9.4,0.0
+boston,Boston,2026-11-15,Weekends,Members,Classic,3730,9.4,0.0
+boston,Boston,2026-11-15,Weekends,Members,Electric,3930,9.4,0.0
+boston,Boston,2026-11-16,Weekdays,Casual riders,Classic,1326,10.6,0.0
+boston,Boston,2026-11-16,Weekdays,Casual riders,Electric,1363,10.6,0.0
+boston,Boston,2026-11-16,Weekdays,Members,Classic,5988,10.6,0.0
+boston,Boston,2026-11-16,Weekdays,Members,Electric,6019,10.6,0.0
+boston,Boston,2026-11-17,Weekdays,Casual riders,Classic,1557,12.8,0.0
+boston,Boston,2026-11-17,Weekdays,Casual riders,Electric,1545,12.8,0.0
+boston,Boston,2026-11-17,Weekdays,Members,Classic,6478,12.8,0.0
+boston,Boston,2026-11-17,Weekdays,Members,Electric,6836,12.8,0.0
+boston,Boston,2026-11-18,Weekdays,Casual riders,Classic,1886,16.7,0.0
+boston,Boston,2026-11-18,Weekdays,Casual riders,Electric,1937,16.7,0.0
+boston,Boston,2026-11-18,Weekdays,Members,Classic,7136,16.7,0.0
+boston,Boston,2026-11-18,Weekdays,Members,Electric,7159,16.7,0.0
+boston,Boston,2026-11-19,Weekdays,Casual riders,Classic,2084,16.5,0.0
+boston,Boston,2026-11-19,Weekdays,Casual riders,Electric,1980,16.5,0.0
+boston,Boston,2026-11-19,Weekdays,Members,Classic,6964,16.5,0.0
+boston,Boston,2026-11-19,Weekdays,Members,Electric,7255,16.5,0.0
+boston,Boston,2026-11-20,Weekdays,Casual riders,Classic,2718,18.8,0.0
+boston,Boston,2026-11-20,Weekdays,Casual riders,Electric,2537,18.8,0.0
+boston,Boston,2026-11-20,Weekdays,Members,Classic,6685,18.8,0.0
+boston,Boston,2026-11-20,Weekdays,Members,Electric,7003,18.8,0.0
+boston,Boston,2026-11-21,Weekends,Casual riders,Classic,4219,15.1,0.0
+boston,Boston,2026-11-21,Weekends,Casual riders,Electric,3048,15.1,0.0
+boston,Boston,2026-11-21,Weekends,Members,Classic,4865,15.1,0.0
+boston,Boston,2026-11-21,Weekends,Members,Electric,5027,15.1,0.0
+boston,Boston,2026-11-22,Weekends,Casual riders,Classic,2252,13.6,12.3
+boston,Boston,2026-11-22,Weekends,Casual riders,Electric,1719,13.6,12.3
+boston,Boston,2026-11-22,Weekends,Members,Classic,3549,13.6,12.3
+boston,Boston,2026-11-22,Weekends,Members,Electric,3777,13.6,12.3
+boston,Boston,2026-11-23,Weekdays,Casual riders,Classic,1660,19.7,10.8
+boston,Boston,2026-11-23,Weekdays,Casual riders,Electric,1588,19.7,10.8
+boston,Boston,2026-11-23,Weekdays,Members,Classic,5647,19.7,10.8
+boston,Boston,2026-11-23,Weekdays,Members,Electric,5934,19.7,10.8
+boston,Boston,2026-11-24,Weekdays,Casual riders,Classic,1160,7.3,0.0
+boston,Boston,2026-11-24,Weekdays,Casual riders,Electric,1316,7.3,0.0
+boston,Boston,2026-11-24,Weekdays,Members,Classic,4894,7.3,0.0
+boston,Boston,2026-11-24,Weekdays,Members,Electric,5387,7.3,0.0
+boston,Boston,2026-11-25,Weekdays,Casual riders,Classic,968,6.1,0.0
+boston,Boston,2026-11-25,Weekdays,Casual riders,Electric,1025,6.1,0.0
+boston,Boston,2026-11-25,Weekdays,Members,Classic,3439,6.1,0.0
+boston,Boston,2026-11-25,Weekdays,Members,Electric,4045,6.1,0.0
+boston,Boston,2026-11-26,Weekdays,Casual riders,Classic,465,9.3,35.5
+boston,Boston,2026-11-26,Weekdays,Casual riders,Electric,467,9.3,35.5
+boston,Boston,2026-11-26,Weekdays,Members,Classic,1087,9.3,35.5
+boston,Boston,2026-11-26,Weekdays,Members,Electric,1214,9.3,35.5
+boston,Boston,2026-11-27,Weekdays,Casual riders,Classic,757,14.4,17.4
+boston,Boston,2026-11-27,Weekdays,Casual riders,Electric,835,14.4,17.4
+boston,Boston,2026-11-27,Weekdays,Members,Classic,1676,14.4,17.4
+boston,Boston,2026-11-27,Weekdays,Members,Electric,2137,14.4,17.4
+boston,Boston,2026-11-28,Weekends,Casual riders,Classic,1203,10.2,0.0
+boston,Boston,2026-11-28,Weekends,Casual riders,Electric,1302,10.2,0.0
+boston,Boston,2026-11-28,Weekends,Members,Classic,2431,10.2,0.0
+boston,Boston,2026-11-28,Weekends,Members,Electric,2827,10.2,0.0
+boston,Boston,2026-11-29,Weekends,Casual riders,Classic,1451,13.0,0.0
+boston,Boston,2026-11-29,Weekends,Casual riders,Electric,1284,13.0,0.0
+boston,Boston,2026-11-29,Weekends,Members,Classic,2979,13.0,0.0
+boston,Boston,2026-11-29,Weekends,Members,Electric,3565,13.0,0.0
+boston,Boston,2026-11-30,Weekdays,Casual riders,Classic,877,15.0,8.4
+boston,Boston,2026-11-30,Weekdays,Casual riders,Electric,1092,15.0,8.4
+boston,Boston,2026-11-30,Weekdays,Members,Classic,3764,15.0,8.4
+boston,Boston,2026-11-30,Weekdays,Members,Electric,4689,15.0,8.4
 chicago,Chicago,2024-11-01,Weekdays,Casual riders,Classic,1758,10.4,0.0
 chicago,Chicago,2024-11-01,Weekdays,Casual riders,Electric,2574,10.4,0.0
 chicago,Chicago,2024-11-01,Weekdays,Members,Classic,4566,10.4,0.0
@@ -5836,6 +5956,126 @@ chicago,Chicago,2026-10-31,Weekends,Casual riders,Classic,1736,15.4,0.0
 chicago,Chicago,2026-10-31,Weekends,Casual riders,Electric,6527,15.4,0.0
 chicago,Chicago,2026-10-31,Weekends,Members,Classic,3235,15.4,0.0
 chicago,Chicago,2026-10-31,Weekends,Members,Electric,8674,15.4,0.0
+chicago,Chicago,2026-11-01,Weekends,Casual riders,Classic,1519,15.7,0.6
+chicago,Chicago,2026-11-01,Weekends,Casual riders,Electric,5649,15.7,0.6
+chicago,Chicago,2026-11-01,Weekends,Members,Classic,3045,15.7,0.6
+chicago,Chicago,2026-11-01,Weekends,Members,Electric,7407,15.7,0.6
+chicago,Chicago,2026-11-02,Weekdays,Casual riders,Classic,824,16.1,0.3
+chicago,Chicago,2026-11-02,Weekdays,Casual riders,Electric,3747,16.1,0.3
+chicago,Chicago,2026-11-02,Weekdays,Members,Classic,4144,16.1,0.3
+chicago,Chicago,2026-11-02,Weekdays,Members,Electric,10304,16.1,0.3
+chicago,Chicago,2026-11-03,Weekdays,Casual riders,Classic,964,22.1,8.3
+chicago,Chicago,2026-11-03,Weekdays,Casual riders,Electric,4471,22.1,8.3
+chicago,Chicago,2026-11-03,Weekdays,Members,Classic,4735,22.1,8.3
+chicago,Chicago,2026-11-03,Weekdays,Members,Electric,12021,22.1,8.3
+chicago,Chicago,2026-11-04,Weekdays,Casual riders,Classic,790,18.5,3.7
+chicago,Chicago,2026-11-04,Weekdays,Casual riders,Electric,3903,18.5,3.7
+chicago,Chicago,2026-11-04,Weekdays,Members,Classic,4228,18.5,3.7
+chicago,Chicago,2026-11-04,Weekdays,Members,Electric,11296,18.5,3.7
+chicago,Chicago,2026-11-05,Weekdays,Casual riders,Classic,553,11.8,4.2
+chicago,Chicago,2026-11-05,Weekdays,Casual riders,Electric,3014,11.8,4.2
+chicago,Chicago,2026-11-05,Weekdays,Members,Classic,3133,11.8,4.2
+chicago,Chicago,2026-11-05,Weekdays,Members,Electric,8701,11.8,4.2
+chicago,Chicago,2026-11-06,Weekdays,Casual riders,Classic,740,8.6,0.2
+chicago,Chicago,2026-11-06,Weekdays,Casual riders,Electric,3563,8.6,0.2
+chicago,Chicago,2026-11-06,Weekdays,Members,Classic,2942,8.6,0.2
+chicago,Chicago,2026-11-06,Weekdays,Members,Electric,8169,8.6,0.2
+chicago,Chicago,2026-11-07,Weekends,Casual riders,Classic,1266,9.6,0.0
+chicago,Chicago,2026-11-07,Weekends,Casual riders,Electric,4838,9.6,0.0
+chicago,Chicago,2026-11-07,Weekends,Members,Classic,2847,9.6,0.0
+chicago,Chicago,2026-11-07,Weekends,Members,Electric,7210,9.6,0.0
+chicago,Chicago,2026-11-08,Weekends,Casual riders,Classic,1322,14.6,0.0
+chicago,Chicago,2026-11-08,Weekends,Casual riders,Electric,4906,14.6,0.0
+chicago,Chicago,2026-11-08,Weekends,Members,Classic,2948,14.6,0.0
+chicago,Chicago,2026-11-08,Weekends,Members,Electric,7184,14.6,0.0
+chicago,Chicago,2026-11-09,Weekdays,Casual riders,Classic,785,14.3,0.0
+chicago,Chicago,2026-11-09,Weekdays,Casual riders,Electric,3466,14.3,0.0
+chicago,Chicago,2026-11-09,Weekdays,Members,Classic,3868,14.3,0.0
+chicago,Chicago,2026-11-09,Weekdays,Members,Electric,9241,14.3,0.0
+chicago,Chicago,2026-11-10,Weekdays,Casual riders,Classic,948,16.2,0.0
+chicago,Chicago,2026-11-10,Weekdays,Casual riders,Electric,3834,16.2,0.0
+chicago,Chicago,2026-11-10,Weekdays,Members,Classic,4365,16.2,0.0
+chicago,Chicago,2026-11-10,Weekdays,Members,Electric,11215,16.2,0.0
+chicago,Chicago,2026-11-11,Weekdays,Casual riders,Classic,539,13.5,1.9
+chicago,Chicago,2026-11-11,Weekdays,Casual riders,Electric,3015,13.5,1.9
+chicago,Chicago,2026-11-11,Weekdays,Members,Classic,3177,13.5,1.9
+chicago,Chicago,2026-11-11,Weekdays,Members,Electric,8701,13.5,1.9
+chicago,Chicago,2026-11-12,Weekdays,Casual riders,Classic,463,8.6,1.3
+chicago,Chicago,2026-11-12,Weekdays,Casual riders,Electric,2751,8.6,1.3
+chicago,Chicago,2026-11-12,Weekdays,Members,Classic,2926,8.6,1.3
+chicago,Chicago,2026-11-12,Weekdays,Members,Electric,8717,8.6,1.3
+chicago,Chicago,2026-11-13,Weekdays,Casual riders,Classic,496,5.9,4.0
+chicago,Chicago,2026-11-13,Weekdays,Casual riders,Electric,2760,5.9,4.0
+chicago,Chicago,2026-11-13,Weekdays,Members,Classic,2407,5.9,4.0
+chicago,Chicago,2026-11-13,Weekdays,Members,Electric,6794,5.9,4.0
+chicago,Chicago,2026-11-14,Weekends,Casual riders,Classic,828,7.5,0.1
+chicago,Chicago,2026-11-14,Weekends,Casual riders,Electric,3483,7.5,0.1
+chicago,Chicago,2026-11-14,Weekends,Members,Classic,2243,7.5,0.1
+chicago,Chicago,2026-11-14,Weekends,Members,Electric,6084,7.5,0.1
+chicago,Chicago,2026-11-15,Weekends,Casual riders,Classic,826,9.5,0.0
+chicago,Chicago,2026-11-15,Weekends,Casual riders,Electric,2950,9.5,0.0
+chicago,Chicago,2026-11-15,Weekends,Members,Classic,2365,9.5,0.0
+chicago,Chicago,2026-11-15,Weekends,Members,Electric,5595,9.5,0.0
+chicago,Chicago,2026-11-16,Weekdays,Casual riders,Classic,573,10.6,0.0
+chicago,Chicago,2026-11-16,Weekdays,Casual riders,Electric,2623,10.6,0.0
+chicago,Chicago,2026-11-16,Weekdays,Members,Classic,3288,10.6,0.0
+chicago,Chicago,2026-11-16,Weekdays,Members,Electric,8480,10.6,0.0
+chicago,Chicago,2026-11-17,Weekdays,Casual riders,Classic,611,12.2,0.0
+chicago,Chicago,2026-11-17,Weekdays,Casual riders,Electric,3391,12.2,0.0
+chicago,Chicago,2026-11-17,Weekdays,Members,Classic,3754,12.2,0.0
+chicago,Chicago,2026-11-17,Weekdays,Members,Electric,10098,12.2,0.0
+chicago,Chicago,2026-11-18,Weekdays,Casual riders,Classic,714,14.7,0.0
+chicago,Chicago,2026-11-18,Weekdays,Casual riders,Electric,3657,14.7,0.0
+chicago,Chicago,2026-11-18,Weekdays,Members,Classic,3821,14.7,0.0
+chicago,Chicago,2026-11-18,Weekdays,Members,Electric,10571,14.7,0.0
+chicago,Chicago,2026-11-19,Weekdays,Casual riders,Classic,920,17.0,0.0
+chicago,Chicago,2026-11-19,Weekdays,Casual riders,Electric,4480,17.0,0.0
+chicago,Chicago,2026-11-19,Weekdays,Members,Classic,3934,17.0,0.0
+chicago,Chicago,2026-11-19,Weekdays,Members,Electric,11472,17.0,0.0
+chicago,Chicago,2026-11-20,Weekdays,Casual riders,Classic,1308,17.9,0.0
+chicago,Chicago,2026-11-20,Weekdays,Casual riders,Electric,5264,17.9,0.0
+chicago,Chicago,2026-11-20,Weekdays,Members,Classic,3692,17.9,0.0
+chicago,Chicago,2026-11-20,Weekdays,Members,Electric,10473,17.9,0.0
+chicago,Chicago,2026-11-21,Weekends,Casual riders,Classic,2322,18.2,0.0
+chicago,Chicago,2026-11-21,Weekends,Casual riders,Electric,7285,18.2,0.0
+chicago,Chicago,2026-11-21,Weekends,Members,Classic,3432,18.2,0.0
+chicago,Chicago,2026-11-21,Weekends,Members,Electric,9469,18.2,0.0
+chicago,Chicago,2026-11-22,Weekends,Casual riders,Classic,833,14.5,2.8
+chicago,Chicago,2026-11-22,Weekends,Casual riders,Electric,3321,14.5,2.8
+chicago,Chicago,2026-11-22,Weekends,Members,Classic,1763,14.5,2.8
+chicago,Chicago,2026-11-22,Weekends,Members,Electric,4936,14.5,2.8
+chicago,Chicago,2026-11-23,Weekdays,Casual riders,Classic,418,5.7,0.0
+chicago,Chicago,2026-11-23,Weekdays,Casual riders,Electric,2098,5.7,0.0
+chicago,Chicago,2026-11-23,Weekdays,Members,Classic,2229,5.7,0.0
+chicago,Chicago,2026-11-23,Weekdays,Members,Electric,6207,5.7,0.0
+chicago,Chicago,2026-11-24,Weekdays,Casual riders,Classic,389,4.4,1.6
+chicago,Chicago,2026-11-24,Weekdays,Casual riders,Electric,2069,4.4,1.6
+chicago,Chicago,2026-11-24,Weekdays,Members,Classic,2118,4.4,1.6
+chicago,Chicago,2026-11-24,Weekdays,Members,Electric,6175,4.4,1.6
+chicago,Chicago,2026-11-25,Weekdays,Casual riders,Classic,338,6.0,0.2
+chicago,Chicago,2026-11-25,Weekdays,Casual riders,Electric,1724,6.0,0.2
+chicago,Chicago,2026-11-25,Weekdays,Members,Classic,1613,6.0,0.2
+chicago,Chicago,2026-11-25,Weekdays,Members,Electric,4564,6.0,0.2
+chicago,Chicago,2026-11-26,Weekdays,Casual riders,Classic,177,7.5,22.5
+chicago,Chicago,2026-11-26,Weekdays,Casual riders,Electric,851,7.5,22.5
+chicago,Chicago,2026-11-26,Weekdays,Members,Classic,466,7.5,22.5
+chicago,Chicago,2026-11-26,Weekdays,Members,Electric,1397,7.5,22.5
+chicago,Chicago,2026-11-27,Weekdays,Casual riders,Classic,389,7.5,10.9
+chicago,Chicago,2026-11-27,Weekdays,Casual riders,Electric,1503,7.5,10.9
+chicago,Chicago,2026-11-27,Weekdays,Members,Classic,1018,7.5,10.9
+chicago,Chicago,2026-11-27,Weekdays,Members,Electric,2766,7.5,10.9
+chicago,Chicago,2026-11-28,Weekends,Casual riders,Classic,870,11.1,0.0
+chicago,Chicago,2026-11-28,Weekends,Casual riders,Electric,2776,11.1,0.0
+chicago,Chicago,2026-11-28,Weekends,Members,Classic,1612,11.1,0.0
+chicago,Chicago,2026-11-28,Weekends,Members,Electric,4174,11.1,0.0
+chicago,Chicago,2026-11-29,Weekends,Casual riders,Classic,274,8.3,4.9
+chicago,Chicago,2026-11-29,Weekends,Casual riders,Electric,1432,8.3,4.9
+chicago,Chicago,2026-11-29,Weekends,Members,Classic,1075,8.3,4.9
+chicago,Chicago,2026-11-29,Weekends,Members,Electric,2883,8.3,4.9
+chicago,Chicago,2026-11-30,Weekdays,Casual riders,Classic,404,5.0,0.0
+chicago,Chicago,2026-11-30,Weekdays,Casual riders,Electric,1994,5.0,0.0
+chicago,Chicago,2026-11-30,Weekdays,Members,Classic,2722,5.0,0.0
+chicago,Chicago,2026-11-30,Weekdays,Members,Electric,6706,5.0,0.0
 new_york,New York,2024-11-01,Weekdays,Casual riders,Classic,9939,26.7,0.3
 new_york,New York,2024-11-01,Weekdays,Casual riders,Electric,27624,26.7,0.3
 new_york,New York,2024-11-01,Weekdays,Members,Classic,47260,26.7,0.3
@@ -8752,6 +8992,126 @@ new_york,New York,2026-10-31,Weekends,Casual riders,Classic,9651,15.9,0.0
 new_york,New York,2026-10-31,Weekends,Casual riders,Electric,35079,15.9,0.0
 new_york,New York,2026-10-31,Weekends,Members,Classic,31084,15.9,0.0
 new_york,New York,2026-10-31,Weekends,Members,Electric,94355,15.9,0.0
+new_york,New York,2026-11-01,Weekends,Casual riders,Classic,10361,16.1,0.0
+new_york,New York,2026-11-01,Weekends,Casual riders,Electric,30999,16.1,0.0
+new_york,New York,2026-11-01,Weekends,Members,Classic,31425,16.1,0.0
+new_york,New York,2026-11-01,Weekends,Members,Electric,78982,16.1,0.0
+new_york,New York,2026-11-02,Weekdays,Casual riders,Classic,5820,19.3,0.0
+new_york,New York,2026-11-02,Weekdays,Casual riders,Electric,18260,19.3,0.0
+new_york,New York,2026-11-02,Weekdays,Members,Classic,40097,19.3,0.0
+new_york,New York,2026-11-02,Weekdays,Members,Electric,91229,19.3,0.0
+new_york,New York,2026-11-03,Weekdays,Casual riders,Classic,5326,21.1,0.0
+new_york,New York,2026-11-03,Weekdays,Casual riders,Electric,18168,21.1,0.0
+new_york,New York,2026-11-03,Weekdays,Members,Classic,42332,21.1,0.0
+new_york,New York,2026-11-03,Weekdays,Members,Electric,101146,21.1,0.0
+new_york,New York,2026-11-04,Weekdays,Casual riders,Classic,5256,22.7,0.0
+new_york,New York,2026-11-04,Weekdays,Casual riders,Electric,20290,22.7,0.0
+new_york,New York,2026-11-04,Weekdays,Members,Classic,43591,22.7,0.0
+new_york,New York,2026-11-04,Weekdays,Members,Electric,109050,22.7,0.0
+new_york,New York,2026-11-05,Weekdays,Casual riders,Classic,4454,22.7,8.3
+new_york,New York,2026-11-05,Weekdays,Casual riders,Electric,19123,22.7,8.3
+new_york,New York,2026-11-05,Weekdays,Members,Classic,39272,22.7,8.3
+new_york,New York,2026-11-05,Weekdays,Members,Electric,103564,22.7,8.3
+new_york,New York,2026-11-06,Weekdays,Casual riders,Classic,2298,21.1,15.5
+new_york,New York,2026-11-06,Weekdays,Casual riders,Electric,11699,21.1,15.5
+new_york,New York,2026-11-06,Weekdays,Members,Classic,20875,21.1,15.5
+new_york,New York,2026-11-06,Weekdays,Members,Electric,62859,21.1,15.5
+new_york,New York,2026-11-07,Weekends,Casual riders,Classic,7469,15.6,0.3
+new_york,New York,2026-11-07,Weekends,Casual riders,Electric,25778,15.6,0.3
+new_york,New York,2026-11-07,Weekends,Members,Classic,30349,15.6,0.3
+new_york,New York,2026-11-07,Weekends,Members,Electric,84787,15.6,0.3
+new_york,New York,2026-11-08,Weekends,Casual riders,Classic,6491,15.6,0.1
+new_york,New York,2026-11-08,Weekends,Casual riders,Electric,21785,15.6,0.1
+new_york,New York,2026-11-08,Weekends,Members,Classic,27914,15.6,0.1
+new_york,New York,2026-11-08,Weekends,Members,Electric,74399,15.6,0.1
+new_york,New York,2026-11-09,Weekdays,Casual riders,Classic,3107,14.4,0.0
+new_york,New York,2026-11-09,Weekdays,Casual riders,Electric,13411,14.4,0.0
+new_york,New York,2026-11-09,Weekdays,Members,Classic,34679,14.4,0.0
+new_york,New York,2026-11-09,Weekdays,Members,Electric,86189,14.4,0.0
+new_york,New York,2026-11-10,Weekdays,Casual riders,Classic,3962,16.5,0.0
+new_york,New York,2026-11-10,Weekdays,Casual riders,Electric,16163,16.5,0.0
+new_york,New York,2026-11-10,Weekdays,Members,Classic,38628,16.5,0.0
+new_york,New York,2026-11-10,Weekdays,Members,Electric,98685,16.5,0.0
+new_york,New York,2026-11-11,Weekdays,Casual riders,Classic,4552,16.8,0.0
+new_york,New York,2026-11-11,Weekdays,Casual riders,Electric,18572,16.8,0.0
+new_york,New York,2026-11-11,Weekdays,Members,Classic,38163,16.8,0.0
+new_york,New York,2026-11-11,Weekdays,Members,Electric,98873,16.8,0.0
+new_york,New York,2026-11-12,Weekdays,Casual riders,Classic,1482,14.8,19.0
+new_york,New York,2026-11-12,Weekdays,Casual riders,Electric,7463,14.8,19.0
+new_york,New York,2026-11-12,Weekdays,Members,Classic,19769,14.8,19.0
+new_york,New York,2026-11-12,Weekdays,Members,Electric,51865,14.8,19.0
+new_york,New York,2026-11-13,Weekdays,Casual riders,Classic,1480,8.8,5.4
+new_york,New York,2026-11-13,Weekdays,Casual riders,Electric,7695,8.8,5.4
+new_york,New York,2026-11-13,Weekdays,Members,Classic,15715,8.8,5.4
+new_york,New York,2026-11-13,Weekdays,Members,Electric,47491,8.8,5.4
+new_york,New York,2026-11-14,Weekends,Casual riders,Classic,4130,7.4,0.0
+new_york,New York,2026-11-14,Weekends,Casual riders,Electric,15904,7.4,0.0
+new_york,New York,2026-11-14,Weekends,Members,Classic,24354,7.4,0.0
+new_york,New York,2026-11-14,Weekends,Members,Electric,66563,7.4,0.0
+new_york,New York,2026-11-15,Weekends,Casual riders,Classic,4471,10.2,0.0
+new_york,New York,2026-11-15,Weekends,Casual riders,Electric,14963,10.2,0.0
+new_york,New York,2026-11-15,Weekends,Members,Classic,24282,10.2,0.0
+new_york,New York,2026-11-15,Weekends,Members,Electric,62671,10.2,0.0
+new_york,New York,2026-11-16,Weekdays,Casual riders,Classic,2842,12.4,0.0
+new_york,New York,2026-11-16,Weekdays,Casual riders,Electric,11174,12.4,0.0
+new_york,New York,2026-11-16,Weekdays,Members,Classic,33077,12.4,0.0
+new_york,New York,2026-11-16,Weekdays,Members,Electric,79012,12.4,0.0
+new_york,New York,2026-11-17,Weekdays,Casual riders,Classic,3239,13.6,0.0
+new_york,New York,2026-11-17,Weekdays,Casual riders,Electric,13044,13.6,0.0
+new_york,New York,2026-11-17,Weekdays,Members,Classic,36392,13.6,0.0
+new_york,New York,2026-11-17,Weekdays,Members,Electric,90800,13.6,0.0
+new_york,New York,2026-11-18,Weekdays,Casual riders,Classic,3425,16.6,0.0
+new_york,New York,2026-11-18,Weekdays,Casual riders,Electric,15416,16.6,0.0
+new_york,New York,2026-11-18,Weekdays,Members,Classic,37668,16.6,0.0
+new_york,New York,2026-11-18,Weekdays,Members,Electric,98676,16.6,0.0
+new_york,New York,2026-11-19,Weekdays,Casual riders,Classic,3739,17.0,0.0
+new_york,New York,2026-11-19,Weekdays,Casual riders,Electric,16719,17.0,0.0
+new_york,New York,2026-11-19,Weekdays,Members,Classic,36863,17.0,0.0
+new_york,New York,2026-11-19,Weekdays,Members,Electric,100535,17.0,0.0
+new_york,New York,2026-11-20,Weekdays,Casual riders,Classic,5118,19.6,0.0
+new_york,New York,2026-11-20,Weekdays,Casual riders,Electric,21526,19.6,0.0
+new_york,New York,2026-11-20,Weekdays,Members,Classic,35237,19.6,0.0
+new_york,New York,2026-11-20,Weekdays,Members,Electric,102267,19.6,0.0
+new_york,New York,2026-11-21,Weekends,Casual riders,Classic,7317,17.3,0.0
+new_york,New York,2026-11-21,Weekends,Casual riders,Electric,27012,17.3,0.0
+new_york,New York,2026-11-21,Weekends,Members,Classic,29319,17.3,0.0
+new_york,New York,2026-11-21,Weekends,Members,Electric,85965,17.3,0.0
+new_york,New York,2026-11-22,Weekends,Casual riders,Classic,4508,16.5,0.4
+new_york,New York,2026-11-22,Weekends,Casual riders,Electric,17074,16.5,0.4
+new_york,New York,2026-11-22,Weekends,Members,Classic,22638,16.5,0.4
+new_york,New York,2026-11-22,Weekends,Members,Electric,63155,16.5,0.4
+new_york,New York,2026-11-23,Weekdays,Casual riders,Classic,3841,20.2,0.0
+new_york,New York,2026-11-23,Weekdays,Casual riders,Electric,15622,20.2,0.0
+new_york,New York,2026-11-23,Weekdays,Members,Classic,33414,20.2,0.0
+new_york,New York,2026-11-23,Weekdays,Members,Electric,85774,20.2,0.0
+new_york,New York,2026-11-24,Weekdays,Casual riders,Classic,2697,9.6,0.0
+new_york,New York,2026-11-24,Weekdays,Casual riders,Electric,12246,9.6,0.0
+new_york,New York,2026-11-24,Weekdays,Members,Classic,28270,9.6,0.0
+new_york,New York,2026-11-24,Weekdays,Members,Electric,76680,9.6,0.0
+new_york,New York,2026-11-25,Weekdays,Casual riders,Classic,2223,6.4,0.0
+new_york,New York,2026-11-25,Weekdays,Casual riders,Electric,10675,6.4,0.0
+new_york,New York,2026-11-25,Weekdays,Members,Classic,22716,6.4,0.0
+new_york,New York,2026-11-25,Weekdays,Members,Electric,61632,6.4,0.0
+new_york,New York,2026-11-26,Weekdays,Casual riders,Classic,324,9.8,28.3
+new_york,New York,2026-11-26,Weekdays,Casual riders,Electric,2063,9.8,28.3
+new_york,New York,2026-11-26,Weekdays,Members,Classic,3045,9.8,28.3
+new_york,New York,2026-11-26,Weekdays,Members,Electric,9340,9.8,28.3
+new_york,New York,2026-11-27,Weekdays,Casual riders,Classic,1588,14.0,2.4
+new_york,New York,2026-11-27,Weekdays,Casual riders,Electric,7373,14.0,2.4
+new_york,New York,2026-11-27,Weekdays,Members,Classic,11964,14.0,2.4
+new_york,New York,2026-11-27,Weekdays,Members,Electric,32675,14.0,2.4
+new_york,New York,2026-11-28,Weekends,Casual riders,Classic,3066,10.4,0.0
+new_york,New York,2026-11-28,Weekends,Casual riders,Electric,13411,10.4,0.0
+new_york,New York,2026-11-28,Weekends,Members,Classic,16626,10.4,0.0
+new_york,New York,2026-11-28,Weekends,Members,Electric,47828,10.4,0.0
+new_york,New York,2026-11-29,Weekends,Casual riders,Classic,4018,12.8,0.0
+new_york,New York,2026-11-29,Weekends,Casual riders,Electric,14105,12.8,0.0
+new_york,New York,2026-11-29,Weekends,Members,Classic,20627,12.8,0.0
+new_york,New York,2026-11-29,Weekends,Members,Electric,56256,12.8,0.0
+new_york,New York,2026-11-30,Weekdays,Casual riders,Classic,1741,15.4,9.8
+new_york,New York,2026-11-30,Weekdays,Casual riders,Electric,9276,15.4,9.8
+new_york,New York,2026-11-30,Weekdays,Members,Classic,24895,15.4,9.8
+new_york,New York,2026-11-30,Weekdays,Members,Electric,67263,15.4,9.8
 san_francisco,San Francisco,2024-11-01,Weekdays,Casual riders,Classic,487,17.2,1.2
 san_francisco,San Francisco,2024-11-01,Weekdays,Casual riders,Electric,1761,17.2,1.2
 san_francisco,San Francisco,2024-11-01,Weekdays,Members,Classic,1604,17.2,1.2
@@ -11672,6 +12032,126 @@ san_francisco,San Francisco,2026-10-31,Weekends,Casual riders,Classic,1055,16.8,
 san_francisco,San Francisco,2026-10-31,Weekends,Casual riders,Electric,5602,16.8,0.2
 san_francisco,San Francisco,2026-10-31,Weekends,Members,Classic,1734,16.8,0.2
 san_francisco,San Francisco,2026-10-31,Weekends,Members,Electric,11897,16.8,0.2
+san_francisco,San Francisco,2026-11-01,Weekends,Casual riders,Classic,894,17.8,2.9
+san_francisco,San Francisco,2026-11-01,Weekends,Casual riders,Electric,4524,17.8,2.9
+san_francisco,San Francisco,2026-11-01,Weekends,Members,Classic,1908,17.8,2.9
+san_francisco,San Francisco,2026-11-01,Weekends,Members,Electric,10171,17.8,2.9
+san_francisco,San Francisco,2026-11-02,Weekdays,Casual riders,Classic,612,18.3,0.0
+san_francisco,San Francisco,2026-11-02,Weekdays,Casual riders,Electric,2973,18.3,0.0
+san_francisco,San Francisco,2026-11-02,Weekdays,Members,Classic,2903,18.3,0.0
+san_francisco,San Francisco,2026-11-02,Weekdays,Members,Electric,13113,18.3,0.0
+san_francisco,San Francisco,2026-11-03,Weekdays,Casual riders,Classic,427,18.2,7.1
+san_francisco,San Francisco,2026-11-03,Weekdays,Casual riders,Electric,2251,18.2,7.1
+san_francisco,San Francisco,2026-11-03,Weekdays,Members,Classic,2188,18.2,7.1
+san_francisco,San Francisco,2026-11-03,Weekdays,Members,Electric,10880,18.2,7.1
+san_francisco,San Francisco,2026-11-04,Weekdays,Casual riders,Classic,921,18.7,0.0
+san_francisco,San Francisco,2026-11-04,Weekdays,Casual riders,Electric,3980,18.7,0.0
+san_francisco,San Francisco,2026-11-04,Weekdays,Members,Classic,3556,18.7,0.0
+san_francisco,San Francisco,2026-11-04,Weekdays,Members,Electric,14685,18.7,0.0
+san_francisco,San Francisco,2026-11-05,Weekdays,Casual riders,Classic,904,18.6,0.0
+san_francisco,San Francisco,2026-11-05,Weekdays,Casual riders,Electric,3692,18.6,0.0
+san_francisco,San Francisco,2026-11-05,Weekdays,Members,Classic,3064,18.6,0.0
+san_francisco,San Francisco,2026-11-05,Weekdays,Members,Electric,14649,18.6,0.0
+san_francisco,San Francisco,2026-11-06,Weekdays,Casual riders,Classic,758,18.9,0.0
+san_francisco,San Francisco,2026-11-06,Weekdays,Casual riders,Electric,3956,18.9,0.0
+san_francisco,San Francisco,2026-11-06,Weekdays,Members,Classic,2508,18.9,0.0
+san_francisco,San Francisco,2026-11-06,Weekdays,Members,Electric,13855,18.9,0.0
+san_francisco,San Francisco,2026-11-07,Weekends,Casual riders,Classic,1104,20.3,0.0
+san_francisco,San Francisco,2026-11-07,Weekends,Casual riders,Electric,5537,20.3,0.0
+san_francisco,San Francisco,2026-11-07,Weekends,Members,Classic,1918,20.3,0.0
+san_francisco,San Francisco,2026-11-07,Weekends,Members,Electric,11464,20.3,0.0
+san_francisco,San Francisco,2026-11-08,Weekends,Casual riders,Classic,825,19.0,0.0
+san_francisco,San Francisco,2026-11-08,Weekends,Casual riders,Electric,4086,19.0,0.0
+san_francisco,San Francisco,2026-11-08,Weekends,Members,Classic,1644,19.0,0.0
+san_francisco,San Francisco,2026-11-08,Weekends,Members,Electric,10082,19.0,0.0
+san_francisco,San Francisco,2026-11-09,Weekdays,Casual riders,Classic,638,21.2,0.0
+san_francisco,San Francisco,2026-11-09,Weekdays,Casual riders,Electric,2950,21.2,0.0
+san_francisco,San Francisco,2026-11-09,Weekdays,Members,Classic,2968,21.2,0.0
+san_francisco,San Francisco,2026-11-09,Weekdays,Members,Electric,13041,21.2,0.0
+san_francisco,San Francisco,2026-11-10,Weekdays,Casual riders,Classic,773,20.0,0.0
+san_francisco,San Francisco,2026-11-10,Weekdays,Casual riders,Electric,3433,20.0,0.0
+san_francisco,San Francisco,2026-11-10,Weekdays,Members,Classic,3445,20.0,0.0
+san_francisco,San Francisco,2026-11-10,Weekdays,Members,Electric,14743,20.0,0.0
+san_francisco,San Francisco,2026-11-11,Weekdays,Casual riders,Classic,826,22.4,0.0
+san_francisco,San Francisco,2026-11-11,Weekdays,Casual riders,Electric,3871,22.4,0.0
+san_francisco,San Francisco,2026-11-11,Weekdays,Members,Classic,2750,22.4,0.0
+san_francisco,San Francisco,2026-11-11,Weekdays,Members,Electric,13719,22.4,0.0
+san_francisco,San Francisco,2026-11-12,Weekdays,Casual riders,Classic,776,21.0,0.0
+san_francisco,San Francisco,2026-11-12,Weekdays,Casual riders,Electric,3605,21.0,0.0
+san_francisco,San Francisco,2026-11-12,Weekdays,Members,Classic,3160,21.0,0.0
+san_francisco,San Francisco,2026-11-12,Weekdays,Members,Electric,14294,21.0,0.0
+san_francisco,San Francisco,2026-11-13,Weekdays,Casual riders,Classic,270,17.2,32.1
+san_francisco,San Francisco,2026-11-13,Weekdays,Casual riders,Electric,1794,17.2,32.1
+san_francisco,San Francisco,2026-11-13,Weekdays,Members,Classic,1261,17.2,32.1
+san_francisco,San Francisco,2026-11-13,Weekdays,Members,Electric,7343,17.2,32.1
+san_francisco,San Francisco,2026-11-14,Weekends,Casual riders,Classic,829,17.4,1.4
+san_francisco,San Francisco,2026-11-14,Weekends,Casual riders,Electric,4618,17.4,1.4
+san_francisco,San Francisco,2026-11-14,Weekends,Members,Classic,1771,17.4,1.4
+san_francisco,San Francisco,2026-11-14,Weekends,Members,Electric,10716,17.4,1.4
+san_francisco,San Francisco,2026-11-15,Weekends,Casual riders,Classic,386,17.9,15.7
+san_francisco,San Francisco,2026-11-15,Weekends,Casual riders,Electric,1813,17.9,15.7
+san_francisco,San Francisco,2026-11-15,Weekends,Members,Classic,886,17.9,15.7
+san_francisco,San Francisco,2026-11-15,Weekends,Members,Electric,5349,17.9,15.7
+san_francisco,San Francisco,2026-11-16,Weekdays,Casual riders,Classic,467,15.0,7.4
+san_francisco,San Francisco,2026-11-16,Weekdays,Casual riders,Electric,2425,15.0,7.4
+san_francisco,San Francisco,2026-11-16,Weekdays,Members,Classic,2389,15.0,7.4
+san_francisco,San Francisco,2026-11-16,Weekdays,Members,Electric,11719,15.0,7.4
+san_francisco,San Francisco,2026-11-17,Weekdays,Casual riders,Classic,587,14.8,0.1
+san_francisco,San Francisco,2026-11-17,Weekdays,Casual riders,Electric,3031,14.8,0.1
+san_francisco,San Francisco,2026-11-17,Weekdays,Members,Classic,2749,14.8,0.1
+san_francisco,San Francisco,2026-11-17,Weekdays,Members,Electric,13829,14.8,0.1
+san_francisco,San Francisco,2026-11-18,Weekdays,Casual riders,Classic,147,14.4,51.8
+san_francisco,San Francisco,2026-11-18,Weekdays,Casual riders,Electric,1011,14.4,51.8
+san_francisco,San Francisco,2026-11-18,Weekdays,Members,Classic,867,14.4,51.8
+san_francisco,San Francisco,2026-11-18,Weekdays,Members,Electric,4936,14.4,51.8
+san_francisco,San Francisco,2026-11-19,Weekdays,Casual riders,Classic,377,13.4,23.5
+san_francisco,San Francisco,2026-11-19,Weekdays,Casual riders,Electric,2431,13.4,23.5
+san_francisco,San Francisco,2026-11-19,Weekdays,Members,Classic,1873,13.4,23.5
+san_francisco,San Francisco,2026-11-19,Weekdays,Members,Electric,11133,13.4,23.5
+san_francisco,San Francisco,2026-11-20,Weekdays,Casual riders,Classic,559,13.3,6.9
+san_francisco,San Francisco,2026-11-20,Weekdays,Casual riders,Electric,3110,13.3,6.9
+san_francisco,San Francisco,2026-11-20,Weekdays,Members,Classic,1970,13.3,6.9
+san_francisco,San Francisco,2026-11-20,Weekdays,Members,Electric,11471,13.3,6.9
+san_francisco,San Francisco,2026-11-21,Weekends,Casual riders,Classic,544,13.3,5.9
+san_francisco,San Francisco,2026-11-21,Weekends,Casual riders,Electric,2763,13.3,5.9
+san_francisco,San Francisco,2026-11-21,Weekends,Members,Classic,1251,13.3,5.9
+san_francisco,San Francisco,2026-11-21,Weekends,Members,Electric,7371,13.3,5.9
+san_francisco,San Francisco,2026-11-22,Weekends,Casual riders,Classic,456,12.4,0.0
+san_francisco,San Francisco,2026-11-22,Weekends,Casual riders,Electric,2395,12.4,0.0
+san_francisco,San Francisco,2026-11-22,Weekends,Members,Classic,1198,12.4,0.0
+san_francisco,San Francisco,2026-11-22,Weekends,Members,Electric,7192,12.4,0.0
+san_francisco,San Francisco,2026-11-23,Weekdays,Casual riders,Classic,479,14.0,0.0
+san_francisco,San Francisco,2026-11-23,Weekdays,Casual riders,Electric,2320,14.0,0.0
+san_francisco,San Francisco,2026-11-23,Weekdays,Members,Classic,1815,14.0,0.0
+san_francisco,San Francisco,2026-11-23,Weekdays,Members,Electric,9679,14.0,0.0
+san_francisco,San Francisco,2026-11-24,Weekdays,Casual riders,Classic,379,17.0,5.7
+san_francisco,San Francisco,2026-11-24,Weekdays,Casual riders,Electric,2279,17.0,5.7
+san_francisco,San Francisco,2026-11-24,Weekdays,Members,Classic,1647,17.0,5.7
+san_francisco,San Francisco,2026-11-24,Weekdays,Members,Electric,8839,17.0,5.7
+san_francisco,San Francisco,2026-11-25,Weekdays,Casual riders,Classic,399,16.7,11.4
+san_francisco,San Francisco,2026-11-25,Weekdays,Casual riders,Electric,2410,16.7,11.4
+san_francisco,San Francisco,2026-11-25,Weekdays,Members,Classic,1335,16.7,11.4
+san_francisco,San Francisco,2026-11-25,Weekdays,Members,Electric,7636,16.7,11.4
+san_francisco,San Francisco,2026-11-26,Weekdays,Casual riders,Classic,400,16.8,0.0
+san_francisco,San Francisco,2026-11-26,Weekdays,Casual riders,Electric,2208,16.8,0.0
+san_francisco,San Francisco,2026-11-26,Weekdays,Members,Classic,721,16.8,0.0
+san_francisco,San Francisco,2026-11-26,Weekdays,Members,Electric,3701,16.8,0.0
+san_francisco,San Francisco,2026-11-27,Weekdays,Casual riders,Classic,460,15.2,0.0
+san_francisco,San Francisco,2026-11-27,Weekdays,Casual riders,Electric,2344,15.2,0.0
+san_francisco,San Francisco,2026-11-27,Weekdays,Members,Classic,973,15.2,0.0
+san_francisco,San Francisco,2026-11-27,Weekdays,Members,Electric,5019,15.2,0.0
+san_francisco,San Francisco,2026-11-28,Weekends,Casual riders,Classic,544,16.7,0.0
+san_francisco,San Francisco,2026-11-28,Weekends,Casual riders,Electric,3126,16.7,0.0
+san_francisco,San Francisco,2026-11-28,Weekends,Members,Classic,1153,16.7,0.0
+san_francisco,San Francisco,2026-11-28,Weekends,Members,Electric,6188,16.7,0.0
+san_francisco,San Francisco,2026-11-29,Weekends,Casual riders,Classic,169,18.0,9.6
+san_francisco,San Francisco,2026-11-29,Weekends,Casual riders,Electric,1127,18.0,9.6
+san_francisco,San Francisco,2026-11-29,Weekends,Members,Classic,574,18.0,9.6
+san_francisco,San Francisco,2026-11-29,Weekends,Members,Electric,3494,18.0,9.6
+san_francisco,San Francisco,2026-11-30,Weekdays,Casual riders,Classic,290,16.4,8.1
+san_francisco,San Francisco,2026-11-30,Weekdays,Casual riders,Electric,1718,16.4,8.1
+san_francisco,San Francisco,2026-11-30,Weekdays,Members,Classic,1586,16.4,8.1
+san_francisco,San Francisco,2026-11-30,Weekdays,Members,Electric,8686,16.4,8.1
 washington,Washington DC,2024-11-01,Weekdays,Casual riders,Classic,3145,25.3,0.4
 washington,Washington DC,2024-11-01,Weekdays,Casual riders,Electric,4574,25.3,0.4
 washington,Washington DC,2024-11-01,Weekdays,Members,Classic,5902,25.3,0.4
@@ -14592,3 +15072,123 @@ washington,Washington DC,2026-10-31,Weekends,Casual riders,Classic,2126,16.5,0.0
 washington,Washington DC,2026-10-31,Weekends,Casual riders,Electric,5756,16.5,0.0
 washington,Washington DC,2026-10-31,Weekends,Members,Classic,3890,16.5,0.0
 washington,Washington DC,2026-10-31,Weekends,Members,Electric,11317,16.5,0.0
+washington,Washington DC,2026-11-01,Weekends,Casual riders,Classic,2077,17.3,0.0
+washington,Washington DC,2026-11-01,Weekends,Casual riders,Electric,4683,17.3,0.0
+washington,Washington DC,2026-11-01,Weekends,Members,Classic,3446,17.3,0.0
+washington,Washington DC,2026-11-01,Weekends,Members,Electric,9429,17.3,0.0
+washington,Washington DC,2026-11-02,Weekdays,Casual riders,Classic,1066,17.6,0.0
+washington,Washington DC,2026-11-02,Weekdays,Casual riders,Electric,3104,17.6,0.0
+washington,Washington DC,2026-11-02,Weekdays,Members,Classic,4152,17.6,0.0
+washington,Washington DC,2026-11-02,Weekdays,Members,Electric,10470,17.6,0.0
+washington,Washington DC,2026-11-03,Weekdays,Casual riders,Classic,1288,21.7,0.0
+washington,Washington DC,2026-11-03,Weekdays,Casual riders,Electric,3739,21.7,0.0
+washington,Washington DC,2026-11-03,Weekdays,Members,Classic,5124,21.7,0.0
+washington,Washington DC,2026-11-03,Weekdays,Members,Electric,12406,21.7,0.0
+washington,Washington DC,2026-11-04,Weekdays,Casual riders,Classic,1157,23.4,0.0
+washington,Washington DC,2026-11-04,Weekdays,Casual riders,Electric,3498,23.4,0.0
+washington,Washington DC,2026-11-04,Weekdays,Members,Classic,5194,23.4,0.0
+washington,Washington DC,2026-11-04,Weekdays,Members,Electric,12516,23.4,0.0
+washington,Washington DC,2026-11-05,Weekdays,Casual riders,Classic,1103,23.1,8.2
+washington,Washington DC,2026-11-05,Weekdays,Casual riders,Electric,3338,23.1,8.2
+washington,Washington DC,2026-11-05,Weekdays,Members,Classic,4634,23.1,8.2
+washington,Washington DC,2026-11-05,Weekdays,Members,Electric,11710,23.1,8.2
+washington,Washington DC,2026-11-06,Weekdays,Casual riders,Classic,1124,20.4,28.1
+washington,Washington DC,2026-11-06,Weekdays,Casual riders,Electric,3736,20.4,28.1
+washington,Washington DC,2026-11-06,Weekdays,Members,Classic,3735,20.4,28.1
+washington,Washington DC,2026-11-06,Weekdays,Members,Electric,10708,20.4,28.1
+washington,Washington DC,2026-11-07,Weekends,Casual riders,Classic,2022,15.0,0.0
+washington,Washington DC,2026-11-07,Weekends,Casual riders,Electric,5352,15.0,0.0
+washington,Washington DC,2026-11-07,Weekends,Members,Classic,3598,15.0,0.0
+washington,Washington DC,2026-11-07,Weekends,Members,Electric,10131,15.0,0.0
+washington,Washington DC,2026-11-08,Weekends,Casual riders,Classic,1691,16.0,0.0
+washington,Washington DC,2026-11-08,Weekends,Casual riders,Electric,3924,16.0,0.0
+washington,Washington DC,2026-11-08,Weekends,Members,Classic,3304,16.0,0.0
+washington,Washington DC,2026-11-08,Weekends,Members,Electric,8972,16.0,0.0
+washington,Washington DC,2026-11-09,Weekdays,Casual riders,Classic,794,17.5,0.0
+washington,Washington DC,2026-11-09,Weekdays,Casual riders,Electric,2653,17.5,0.0
+washington,Washington DC,2026-11-09,Weekdays,Members,Classic,4231,17.5,0.0
+washington,Washington DC,2026-11-09,Weekdays,Members,Electric,10379,17.5,0.0
+washington,Washington DC,2026-11-10,Weekdays,Casual riders,Classic,1008,19.6,0.0
+washington,Washington DC,2026-11-10,Weekdays,Casual riders,Electric,3227,19.6,0.0
+washington,Washington DC,2026-11-10,Weekdays,Members,Classic,4798,19.6,0.0
+washington,Washington DC,2026-11-10,Weekdays,Members,Electric,11960,19.6,0.0
+washington,Washington DC,2026-11-11,Weekdays,Casual riders,Classic,1435,19.3,0.0
+washington,Washington DC,2026-11-11,Weekdays,Casual riders,Electric,3786,19.3,0.0
+washington,Washington DC,2026-11-11,Weekdays,Members,Classic,4505,19.3,0.0
+washington,Washington DC,2026-11-11,Weekdays,Members,Electric,11468,19.3,0.0
+washington,Washington DC,2026-11-12,Weekdays,Casual riders,Classic,804,17.6,7.8
+washington,Washington DC,2026-11-12,Weekdays,Casual riders,Electric,2963,17.6,7.8
+washington,Washington DC,2026-11-12,Weekdays,Members,Classic,3914,17.6,7.8
+washington,Washington DC,2026-11-12,Weekdays,Members,Electric,11035,17.6,7.8
+washington,Washington DC,2026-11-13,Weekdays,Casual riders,Classic,833,10.1,0.0
+washington,Washington DC,2026-11-13,Weekdays,Casual riders,Electric,3174,10.1,0.0
+washington,Washington DC,2026-11-13,Weekdays,Members,Classic,3439,10.1,0.0
+washington,Washington DC,2026-11-13,Weekdays,Members,Electric,10575,10.1,0.0
+washington,Washington DC,2026-11-14,Weekends,Casual riders,Classic,1104,9.8,0.0
+washington,Washington DC,2026-11-14,Weekends,Casual riders,Electric,3588,9.8,0.0
+washington,Washington DC,2026-11-14,Weekends,Members,Classic,2761,9.8,0.0
+washington,Washington DC,2026-11-14,Weekends,Members,Electric,8792,9.8,0.0
+washington,Washington DC,2026-11-15,Weekends,Casual riders,Classic,950,11.2,0.0
+washington,Washington DC,2026-11-15,Weekends,Casual riders,Electric,3082,11.2,0.0
+washington,Washington DC,2026-11-15,Weekends,Members,Classic,2693,11.2,0.0
+washington,Washington DC,2026-11-15,Weekends,Members,Electric,7729,11.2,0.0
+washington,Washington DC,2026-11-16,Weekdays,Casual riders,Classic,777,13.6,0.0
+washington,Washington DC,2026-11-16,Weekdays,Casual riders,Electric,2544,13.6,0.0
+washington,Washington DC,2026-11-16,Weekdays,Members,Classic,3869,13.6,0.0
+washington,Washington DC,2026-11-16,Weekdays,Members,Electric,9842,13.6,0.0
+washington,Washington DC,2026-11-17,Weekdays,Casual riders,Classic,751,15.0,0.0
+washington,Washington DC,2026-11-17,Weekdays,Casual riders,Electric,2924,15.0,0.0
+washington,Washington DC,2026-11-17,Weekdays,Members,Classic,4300,15.0,0.0
+washington,Washington DC,2026-11-17,Weekdays,Members,Electric,11113,15.0,0.0
+washington,Washington DC,2026-11-18,Weekdays,Casual riders,Classic,814,19.4,0.0
+washington,Washington DC,2026-11-18,Weekdays,Casual riders,Electric,3087,19.4,0.0
+washington,Washington DC,2026-11-18,Weekdays,Members,Classic,4505,19.4,0.0
+washington,Washington DC,2026-11-18,Weekdays,Members,Electric,11790,19.4,0.0
+washington,Washington DC,2026-11-19,Weekdays,Casual riders,Classic,888,20.2,0.0
+washington,Washington DC,2026-11-19,Weekdays,Casual riders,Electric,3200,20.2,0.0
+washington,Washington DC,2026-11-19,Weekdays,Members,Classic,4341,20.2,0.0
+washington,Washington DC,2026-11-19,Weekdays,Members,Electric,11897,20.2,0.0
+washington,Washington DC,2026-11-20,Weekdays,Casual riders,Classic,1127,21.1,0.0
+washington,Washington DC,2026-11-20,Weekdays,Casual riders,Electric,3954,21.1,0.0
+washington,Washington DC,2026-11-20,Weekdays,Members,Classic,4022,21.1,0.0
+washington,Washington DC,2026-11-20,Weekdays,Members,Electric,11476,21.1,0.0
+washington,Washington DC,2026-11-21,Weekends,Casual riders,Classic,2005,18.1,0.0
+washington,Washington DC,2026-11-21,Weekends,Casual riders,Electric,4781,18.1,0.0
+washington,Washington DC,2026-11-21,Weekends,Members,Classic,3388,18.1,0.0
+washington,Washington DC,2026-11-21,Weekends,Members,Electric,9997,18.1,0.0
+washington,Washington DC,2026-11-22,Weekends,Casual riders,Classic,1045,17.9,3.7
+washington,Washington DC,2026-11-22,Weekends,Casual riders,Electric,2807,17.9,3.7
+washington,Washington DC,2026-11-22,Weekends,Members,Classic,2390,17.9,3.7
+washington,Washington DC,2026-11-22,Weekends,Members,Electric,6820,17.9,3.7
+washington,Washington DC,2026-11-23,Weekdays,Casual riders,Classic,862,20.6,0.6
+washington,Washington DC,2026-11-23,Weekdays,Casual riders,Electric,2732,20.6,0.6
+washington,Washington DC,2026-11-23,Weekdays,Members,Classic,3403,20.6,0.6
+washington,Washington DC,2026-11-23,Weekdays,Members,Electric,9012,20.6,0.6
+washington,Washington DC,2026-11-24,Weekdays,Casual riders,Classic,782,10.6,0.0
+washington,Washington DC,2026-11-24,Weekdays,Casual riders,Electric,2303,10.6,0.0
+washington,Washington DC,2026-11-24,Weekdays,Members,Classic,3082,10.6,0.0
+washington,Washington DC,2026-11-24,Weekdays,Members,Electric,8582,10.6,0.0
+washington,Washington DC,2026-11-25,Weekdays,Casual riders,Classic,443,7.6,0.1
+washington,Washington DC,2026-11-25,Weekdays,Casual riders,Electric,1770,7.6,0.1
+washington,Washington DC,2026-11-25,Weekdays,Members,Classic,2006,7.6,0.1
+washington,Washington DC,2026-11-25,Weekdays,Members,Electric,5931,7.6,0.1
+washington,Washington DC,2026-11-26,Weekdays,Casual riders,Classic,46,13.0,72.5
+washington,Washington DC,2026-11-26,Weekdays,Casual riders,Electric,357,13.0,72.5
+washington,Washington DC,2026-11-26,Weekdays,Members,Classic,200,13.0,72.5
+washington,Washington DC,2026-11-26,Weekdays,Members,Electric,922,13.0,72.5
+washington,Washington DC,2026-11-27,Weekdays,Casual riders,Classic,499,12.0,0.7
+washington,Washington DC,2026-11-27,Weekdays,Casual riders,Electric,1644,12.0,0.7
+washington,Washington DC,2026-11-27,Weekdays,Members,Classic,1294,12.0,0.7
+washington,Washington DC,2026-11-27,Weekdays,Members,Electric,4010,12.0,0.7
+washington,Washington DC,2026-11-28,Weekends,Casual riders,Classic,936,14.2,0.0
+washington,Washington DC,2026-11-28,Weekends,Casual riders,Electric,2549,14.2,0.0
+washington,Washington DC,2026-11-28,Weekends,Members,Classic,1856,14.2,0.0
+washington,Washington DC,2026-11-28,Weekends,Members,Electric,5271,14.2,0.0
+washington,Washington DC,2026-11-29,Weekends,Casual riders,Classic,756,15.7,0.6
+washington,Washington DC,2026-11-29,Weekends,Casual riders,Electric,2232,15.7,0.6
+washington,Washington DC,2026-11-29,Weekends,Members,Classic,2140,15.7,0.6
+washington,Washington DC,2026-11-29,Weekends,Members,Electric,5685,15.7,0.6
+washington,Washington DC,2026-11-30,Weekdays,Casual riders,Classic,484,15.0,11.8
+washington,Washington DC,2026-11-30,Weekdays,Casual riders,Electric,2154,15.0,11.8
+washington,Washington DC,2026-11-30,Weekdays,Members,Classic,3419,15.0,11.8
+washington,Washington DC,2026-11-30,Weekdays,Members,Electric,8889,15.0,11.8
