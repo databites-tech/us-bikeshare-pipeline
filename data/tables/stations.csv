@@ -2136,7 +2136,7 @@ chicago:CHI00292,chicago,Chicago,Divvy,CHI00292,Loomis St & Archer Ave,41.841632
 chicago:CHI00293,chicago,Chicago,Divvy,CHI00293,Calumet Ave & 71st St,41.76550800581,-87.616917925,11.0,,True,2025-06-01,2026-11-01,99.0,59.0,a3acea44-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00294,chicago,Chicago,Divvy,CHI00294,Wells St & Huron St,41.8947953,-87.6343743,28.0,,True,2025-06-01,2026-11-01,42203.0,24308.0,2074213565581244760
 chicago:CHI00295,chicago,Chicago,Divvy,CHI00295,Dearborn St & Erie St,41.89281,-87.63421,15.0,,True,2025-06-01,2026-11-01,26923.0,11706.0,a3a5700b-a135-11e9-9cda-0a87ae2ba916
-chicago:CHI00296,chicago,Chicago,Divvy,CHI00296,Damen Ave & Thomas St (Augusta Blvd),41.901315,-87.677409,23.0,,True,2025-06-01,2026-11-01,12767.0,7794.0,a3a75885-a135-11e9-9cda-0a87ae2ba916
+chicago:CHI00296,chicago,Chicago,Divvy,CHI00296,Damen Ave & Thomas St (Augusta Blvd),41.901315,-87.677409,24.0,,True,2025-06-01,2026-11-01,12767.0,7794.0,a3a75885-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00297,chicago,Chicago,Divvy,CHI00297,Larrabee St & North Ave,41.91021,-87.6435,20.0,,True,2025-06-01,2026-11-01,10668.0,6686.0,a3a3eb9a-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00298,chicago,Chicago,Divvy,CHI00298,Lakefront Trail & Bryn Mawr Ave,41.98404411519213,-87.65228122472763,19.0,,True,2025-06-01,2026-11-01,19950.0,10647.0,97818a9b-0f86-44df-98e6-1bc16812e3d9
 chicago:CHI00299,chicago,Chicago,Divvy,CHI00299,Kingsbury St & Kinzie St,41.88907,-87.63835,27.0,,True,2025-06-01,2026-11-01,51210.0,24852.0,a3a5eb69-a135-11e9-9cda-0a87ae2ba916
@@ -6679,7 +6679,7 @@ new_york:7901.04,new_york,New York,Citi Bike,7901.04,Morris Ave & E 153 St,40.82
 new_york:7903.02,new_york,New York,Citi Bike,7903.02,Broadway & W 133 St,40.8190344,-73.956156,21.0,NYC District,True,2024-10-01,2026-11-01,25343.0,10684.0,a1112e04-bc50-4782-b3d6-bb5902c0e8db
 new_york:7905.05,new_york,New York,Citi Bike,7905.05,Garrison Ave & Manida St,40.818743,-73.890247,30.0,NYC District,True,2024-10-01,2026-11-01,4346.0,1768.0,81a34754-ae08-47a6-964d-4733849a8fab
 new_york:7909.07,new_york,New York,Citi Bike,7909.07,Westchester Ave & Longwood Ave,40.819701,-73.901311,23.0,NYC District,True,2024-10-01,2026-11-01,15298.0,6585.0,7cd61426-ed98-434e-9235-56ed856fead6
-new_york:7910.01,new_york,New York,Citi Bike,7910.01,Lenox Ave & W 144 St,40.819783,-73.936521,22.0,NYC District,True,2024-10-01,2026-11-01,17990.0,7891.0,fe65853e-b20a-4250-9677-2aa177283b72
+new_york:7910.01,new_york,New York,Citi Bike,7910.01,Lenox Ave & W 144 St,40.819783,-73.936521,21.0,NYC District,True,2024-10-01,2026-11-01,17990.0,7891.0,fe65853e-b20a-4250-9677-2aa177283b72
 new_york:7910.1,new_york,New York,Citi Bike,7910.1,Lenox Ave & W 146 St,40.821111,-73.935971,,,False,2024-10-01,2026-08-01,173.0,0.0,
 new_york:7910.10,new_york,New York,Citi Bike,7910.10,Lenox Ave & W 146 St,40.821111,-73.935971,24.0,NYC District,True,2024-10-01,2026-11-01,11404.0,5360.0,b0bac4ef-bb57-4598-a433-75c281170d5b
 new_york:7913.15,new_york,New York,Citi Bike,7913.15,Cauldwell Ave & E 158 St,40.81989,-73.908351,19.0,NYC District,True,2024-10-01,2026-11-01,12836.0,5268.0,19b61564-7629-41b4-80c8-1756135a5442

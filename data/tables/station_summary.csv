@@ -697,7 +697,7 @@ chicago:CHI00291,chicago,Chicago,Halsted St & Dickens Ave,41.919936,-87.64883,20
 chicago:CHI00292,chicago,Chicago,Loomis St & Archer Ave,41.84163253965,-87.6574349533,11.0,1214,-155,560,grew,10.377,-23.959
 chicago:CHI00294,chicago,Chicago,Wells St & Huron St,41.8947953,-87.6343743,28.0,24308,-1292,17895,grew,12.282,-18.058
 chicago:CHI00295,chicago,Chicago,Dearborn St & Erie St,41.89281,-87.63421,15.0,11706,-224,15217,shrank,12.296,-18.279
-chicago:CHI00296,chicago,Chicago,Damen Ave & Thomas St (Augusta Blvd),41.901315,-87.677409,23.0,7794,-59,4973,grew,8.727,-17.335
+chicago:CHI00296,chicago,Chicago,Damen Ave & Thomas St (Augusta Blvd),41.901315,-87.677409,24.0,7794,-59,4973,grew,8.727,-17.335
 chicago:CHI00297,chicago,Chicago,Larrabee St & North Ave,41.91021,-87.6435,20.0,6686,-320,3982,grew,11.528,-16.347
 chicago:CHI00298,chicago,Chicago,Lakefront Trail & Bryn Mawr Ave,41.98404411519213,-87.65228122472763,19.0,10647,391,9303,grew,10.803,-8.152
 chicago:CHI00299,chicago,Chicago,Kingsbury St & Kinzie St,41.88907,-87.63835,27.0,24852,-929,26358,shrank,11.954,-18.694
@@ -3567,7 +3567,7 @@ new_york:7901.04,new_york,New York,Morris Ave & E 153 St,40.820036,-73.921411,19
 new_york:7903.02,new_york,New York,Broadway & W 133 St,40.8190344,-73.956156,21.0,10684,65,12308,shrank,6.63,-7.76
 new_york:7905.05,new_york,New York,Garrison Ave & Manida St,40.818743,-73.890247,30.0,1768,-156,2232,shrank,12.174,-7.792
 new_york:7909.07,new_york,New York,Westchester Ave & Longwood Ave,40.819701,-73.901311,23.0,6585,-280,7188,shrank,11.243,-7.686
-new_york:7910.01,new_york,New York,Lenox Ave & W 144 St,40.819783,-73.936521,22.0,7891,85,8500,shrank,8.282,-7.677
+new_york:7910.01,new_york,New York,Lenox Ave & W 144 St,40.819783,-73.936521,21.0,7891,85,8500,shrank,8.282,-7.677
 new_york:7910.10,new_york,New York,Lenox Ave & W 146 St,40.821111,-73.935971,24.0,5360,-404,5084,grew,8.328,-7.529
 new_york:7913.15,new_york,New York,Cauldwell Ave & E 158 St,40.81989,-73.908351,19.0,5268,8,6222,shrank,10.651,-7.665
 new_york:7915.11,new_york,New York,Edgecombe Ave & W 141 St,40.820681,-73.945144,21.0,12969,39,13167,shrank,7.556,-7.577
