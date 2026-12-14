@@ -2287,7 +2287,7 @@ chicago:CHI00443,chicago,Chicago,Divvy,CHI00443,Blue Island Ave & 18th St,41.857
 chicago:CHI00444,chicago,Chicago,Divvy,CHI00444,Clark St & North Ave,41.911974,-87.631942,15.0,,True,2025-06-01,2026-11-01,17578.0,9993.0,a3a5c440-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00445,chicago,Chicago,Divvy,CHI00445,Cottage Grove Ave & 43rd St,41.816499,-87.606582,11.0,,True,2025-06-01,2026-11-01,1198.0,729.0,a3a99346-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00446,chicago,Chicago,Divvy,CHI00446,Lincoln Ave & Waveland Ave,41.948797,-87.675278,15.0,,True,2025-06-01,2026-11-01,6830.0,3838.0,a3a95142-a135-11e9-9cda-0a87ae2ba916
-chicago:CHI00447,chicago,Chicago,Divvy,CHI00447,LaSalle St & Jackson Blvd,41.878166,-87.631929,35.0,,True,2025-06-01,2026-11-01,20920.0,12945.0,a3a9d00a-a135-11e9-9cda-0a87ae2ba916
+chicago:CHI00447,chicago,Chicago,Divvy,CHI00447,LaSalle St & Jackson Blvd,41.878166,-87.631929,34.0,,True,2025-06-01,2026-11-01,20920.0,12945.0,a3a9d00a-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00448,chicago,Chicago,Divvy,CHI00448,Wabash Ave & 9th St,41.870769,-87.625734,19.0,,True,2025-06-01,2026-11-01,20776.0,11813.0,a3aa9c65-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00449,chicago,Chicago,Divvy,CHI00449,Franklin St & Monroe St,41.880317,-87.635185,48.0,,True,2025-06-01,2026-11-01,21395.0,11882.0,a3a9e44a-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00450,chicago,Chicago,Divvy,CHI00450,Indiana Ave & Roosevelt Rd,41.867888,-87.623041,39.0,,True,2025-06-01,2026-11-01,33522.0,18746.0,a3a945c0-a135-11e9-9cda-0a87ae2ba916
@@ -6295,7 +6295,7 @@ new_york:6816.07,new_york,New York,Citi Bike,6816.07,8 Ave & W 52 St,40.76370739
 new_york:6817.15,new_york,New York,Citi Bike,6817.15,25 Ave & 85 St,40.76328,-73.88404,19.0,NYC District,True,2024-10-01,2026-11-01,5460.0,2621.0,1828968794479100296
 new_york:6819.15,new_york,New York,Citi Bike,6819.15,31 Ave & 34 St,40.763154,-73.920827,23.0,NYC District,True,2024-10-01,2026-11-01,52086.0,26231.0,0e5be726-2452-42a0-9be8-ea85c8408e4c
 new_york:6822.09,new_york,New York,Citi Bike,6822.09,1 Ave & E 68 St,40.76500525,-73.95818491,63.0,NYC District,True,2024-11-01,2026-11-01,218246.0,107536.0,66dd42eb-0aca-11e7-82f6-3863bb44ef7c
-new_york:6824.07,new_york,New York,Citi Bike,6824.07,W 47 St & 10 Ave,40.76269882,-73.99301222,39.0,NYC District,True,2024-10-01,2026-11-01,145625.0,65076.0,66dc73b0-0aca-11e7-82f6-3863bb44ef7c
+new_york:6824.07,new_york,New York,Citi Bike,6824.07,W 47 St & 10 Ave,40.76269882,-73.99301222,38.0,NYC District,True,2024-10-01,2026-11-01,145625.0,65076.0,66dc73b0-0aca-11e7-82f6-3863bb44ef7c
 new_york:6825.03,new_york,New York,Citi Bike,6825.03,77 St & 24 Ave,40.76428,-73.89156,19.0,NYC District,True,2024-10-01,2026-11-01,7131.0,3252.0,1828966882896859944
 new_york:6827.11,new_york,New York,Citi Bike,6827.11,Crescent St & Broadway,40.7633589,-73.9286471,19.0,NYC District,True,2024-10-01,2026-11-01,58415.0,27261.0,9d95a4a9-bcfe-4189-bb7d-abd9992ecbaf
 new_york:6830.02,new_york,New York,Citi Bike,6830.02,E 63 St & 3 Ave,40.763954,-73.9646,37.0,NYC District,True,2024-10-01,2026-11-01,105961.0,44388.0,199ea9dd-8f7e-4e05-a730-55edaacd8787
@@ -6517,7 +6517,7 @@ new_york:7514.06,new_york,New York,Citi Bike,7514.06,Icahn Stadium Plaza,40.7932
 new_york:7520.07,new_york,New York,Citi Bike,7520.07,Columbus Ave & W 95 St,40.7919557,-73.968087,39.0,NYC District,True,2024-10-01,2026-11-01,134001.0,59967.0,66dde845-0aca-11e7-82f6-3863bb44ef7c
 new_york:7522.02,new_york,New York,Citi Bike,7522.02,1 Ave & E 110 St,40.7923272,-73.9383,25.0,NYC District,True,2024-10-01,2026-11-01,54993.0,24763.0,0b613329-b8c8-4b8c-ad40-79952aa41157
 new_york:7524.09,new_york,New York,Citi Bike,7524.09,West End Ave & W 94 St,40.7941654,-73.974124,31.0,NYC District,True,2024-10-01,2026-11-01,62923.0,26095.0,66ddeaff-0aca-11e7-82f6-3863bb44ef7c
-new_york:7524.16,new_york,New York,Citi Bike,7524.16,Riverside Dr & W 91 St,40.79313480986663,-73.97700369358063,59.0,NYC District,True,2024-10-01,2026-11-01,53653.0,24838.0,66de871c-0aca-11e7-82f6-3863bb44ef7c
+new_york:7524.16,new_york,New York,Citi Bike,7524.16,Riverside Dr & W 91 St,40.79313480986663,-73.97700369358063,7.0,NYC District,True,2024-10-01,2026-11-01,53653.0,24838.0,66de871c-0aca-11e7-82f6-3863bb44ef7c
 new_york:7528.31,new_york,New York,Citi Bike,7528.31,E 106 St & Madison Ave,40.7934337,-73.94945003,25.0,NYC District,True,2024-10-01,2026-11-01,43791.0,19580.0,66de43a5-0aca-11e7-82f6-3863bb44ef7c
 new_york:7538.14,new_york,New York,Citi Bike,7538.14,W 100 St & Manhattan Ave,40.795,-73.9645,39.0,NYC District,True,2024-10-01,2026-11-01,73948.0,36340.0,66de099d-0aca-11e7-82f6-3863bb44ef7c
 new_york:7538.18,new_york,New York,Citi Bike,7538.18,Central Park W & W 97 St,40.79249519495111,-73.96417066463071,53.0,NYC District,True,2024-10-01,2026-11-01,107371.0,47332.0,50e05a9f-dce6-4315-a10d-1fa786fc18ee
@@ -6562,7 +6562,7 @@ new_york:7643.18,new_york,New York,Citi Bike,7643.18,Adam Clayton Powell Blvd & 
 new_york:7646.04,new_york,New York,Citi Bike,7646.04,W 110 St & Amsterdam Ave,40.802692,-73.96295,45.0,NYC District,True,2024-10-01,2026-11-01,81843.0,35722.0,4d79bdb9-7c35-4d35-9f6e-3c1b849c453a
 new_york:7648.16,new_york,New York,Citi Bike,7648.16,2 Ave & E 125 St,40.802554,-73.933509,30.0,NYC District,True,2024-10-01,2026-11-01,33441.0,15416.0,bb07a569-cc74-439e-b424-916c0304f136
 new_york:7650.05,new_york,New York,Citi Bike,7650.05,West End Ave & W 107 St,40.8021174,-73.9681805305,31.0,NYC District,True,2024-10-01,2026-11-01,65304.0,30591.0,66de20c8-0aca-11e7-82f6-3863bb44ef7c
-new_york:7652.04,new_york,New York,Citi Bike,7652.04,Lexington Ave & E 120 St,40.8013066,-73.9398167,24.0,NYC District,True,2024-10-01,2026-11-01,22531.0,10105.0,d9bc0b3e-1af8-4cb6-a082-8ef1245ef329
+new_york:7652.04,new_york,New York,Citi Bike,7652.04,Lexington Ave & E 120 St,40.8013066,-73.9398167,29.0,NYC District,True,2024-10-01,2026-11-01,22531.0,10105.0,d9bc0b3e-1af8-4cb6-a082-8ef1245ef329
 new_york:7654.04,new_york,New York,Citi Bike,7654.04,E 138 St & Willow Ave,40.804168,-73.911545,18.0,NYC District,True,2024-10-01,2026-11-01,5439.0,2705.0,de449a58-0edf-4d36-91b4-4b313576e945
 new_york:7655.22,new_york,New York,Citi Bike,7655.22,Lenox Ave & W 117 St,40.8025566,-73.9490782,45.0,NYC District,True,2024-10-01,2026-11-01,64412.0,23605.0,dc8223ad-4108-40a8-9ff5-35e8490b4077
 new_york:7657.03,new_york,New York,Citi Bike,7657.03,St Ann's Ave & Bruckner Blvd,40.803399,-73.919763,17.0,NYC District,True,2024-10-01,2026-11-01,10049.0,6012.0,cb9840a3-4ae2-420d-865c-9ac45e2f5485
@@ -7341,7 +7341,7 @@ san_francisco:OK-I5,san_francisco,San Francisco,Bay Wheels,OK-I5,Telegraph Ave a
 san_francisco:OK-I6,san_francisco,San Francisco,Bay Wheels,OK-I6,Bay Pl at Vernon St,37.81225021872637,-122.2607185732995,23.0,Oakland,True,2024-10-01,2026-11-01,13858.0,7218.0,422ab254-5c2c-4a9c-9368-a49e8dab3ebf
 san_francisco:OK-I6-2,san_francisco,San Francisco,Bay Wheels,OK-I6-2,26th St at Broadway,37.81482406413866,-122.26424569694973,23.0,Oakland,True,2025-06-01,2026-11-01,4138.0,3109.0,2092454487860292510
 san_francisco:OK-I8,san_francisco,San Francisco,Bay Wheels,OK-I8,Grand Ave at Perkins St,37.80889393398715,-122.25646018981932,23.0,Oakland,True,2024-10-01,2026-11-01,12784.0,6957.0,d5eedd49-f998-4b8a-9d1a-22853da216aa
-san_francisco:OK-I9,san_francisco,San Francisco,Bay Wheels,OK-I9,El Embarcadero at Grand Ave,37.808715,-122.2492512,23.0,Oakland,True,2024-10-01,2026-11-01,12627.0,6514.0,70b61cdb-7b5d-4455-84e4-9b9c697b6740
+san_francisco:OK-I9,san_francisco,San Francisco,Bay Wheels,OK-I9,El Embarcadero at Grand Ave,37.808715,-122.2492512,22.0,Oakland,True,2024-10-01,2026-11-01,12627.0,6514.0,70b61cdb-7b5d-4455-84e4-9b9c697b6740
 san_francisco:OK-J16,san_francisco,San Francisco,Bay Wheels,OK-J16,Lynde St at Fruitvale Ave,37.791142,-122.219512,23.0,Oakland,True,2026-01-01,2026-11-01,438.0,438.0,2168485416668293162
 san_francisco:OK-J3,san_francisco,San Francisco,Bay Wheels,OK-J3,24th St at Market St,37.8160598,-122.2782444,19.0,Oakland,True,2024-10-01,2026-11-01,1717.0,682.0,92045ce2-112c-4cd9-ae42-39aac4f43e86
 san_francisco:OK-J4,san_francisco,San Francisco,Bay Wheels,OK-J4,Isabella St at San Pablo Ave,37.814988230424156,-122.27484405040741,19.0,Oakland,True,2024-10-01,2026-11-01,1162.0,656.0,e9b45d4b-900e-4d9f-bb75-74dcea012859
