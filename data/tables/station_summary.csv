@@ -1675,7 +1675,7 @@ new_york:3205.06,new_york,New York,Brooklyn Ave & Tilden Ave,40.64725,-73.94352,
 new_york:3208.07,new_york,New York,Dahill Rd & 12 Ave,40.646037,-73.980963,22.0,3954,39,3552,grew,4.544,-26.963
 new_york:3211.06,new_york,New York,53 St & 2 Ave,40.64744,-74.018846,30.0,2818,58,3499,shrank,1.358,-26.807
 new_york:3214.04,new_york,New York,Tilden Ave & Lott St,40.64661,-73.95401,19.0,1929,25,2540,shrank,6.811,-26.899
-new_york:3220.01,new_york,New York,58 St & Pier 4,40.646475,-74.026081,30.0,4076,-21,3746,grew,0.749,-26.914
+new_york:3220.01,new_york,New York,58 St & Pier 4,40.646475,-74.026081,31.0,4076,-21,3746,grew,0.749,-26.914
 new_york:3223.07,new_york,New York,Ocean Ave & Tennis Ct,40.64873,-73.96084,23.0,4995,54,4485,grew,6.236,-26.664
 new_york:3229.07,new_york,New York,E 48 St & Tilden Ave,40.64795,-73.93182,28.0,742,47,639,grew,8.677,-26.75
 new_york:3230.01,new_york,New York,Caton Ave & E 10 St,40.648481,-73.97058,30.0,7221,318,7634,shrank,5.417,-26.691
@@ -2102,7 +2102,7 @@ new_york:4416.10,new_york,New York,Madison St & Malcolm X Blvd,40.68713,-73.9300
 new_york:4419.03,new_york,New York,Washington Ave & Greene Ave,40.68650065,-73.96563307,19.0,27290,63,9075,grew,5.833,-22.471
 new_york:4422.04,new_york,New York,Columbia St & Degraw St,40.6859296,-74.00242364,21.0,18440,122,18679,shrank,2.739,-22.535
 new_york:4422.05,new_york,New York,Columbia St & Kane St,40.68763155,-74.0016256,20.0,11038,14,12742,shrank,2.806,-22.346
-new_york:4425.02,new_york,New York,Lewis Ave & Madison St,40.686312,-73.935775,23.0,17929,-104,18052,shrank,8.344,-22.492
+new_york:4425.02,new_york,New York,Lewis Ave & Madison St,40.686312,-73.935775,0.0,17929,-104,18052,shrank,8.344,-22.492
 new_york:4428.02,new_york,New York,Cumberland St & Lafayette Ave,40.68753406,-73.97265183,31.0,33761,-99,31938,grew,5.243,-22.356
 new_york:4432.10,new_york,New York,Central Ave & Decatur St,40.6882,-73.90798,24.0,6956,-249,6392,grew,10.682,-22.282
 new_york:4434.06,new_york,New York,Monroe St & Tompkins Ave,40.686203,-73.944694,19.0,25563,109,28366,shrank,7.594,-22.504
@@ -2212,7 +2212,7 @@ new_york:4719.04,new_york,New York,St Felix Ave & 61 St,40.69715,-73.8936,19.0,5
 new_york:4721.01,new_york,New York,Cedar St & Evergreen Ave,40.69671,-73.92807,25.0,12142,-232,10404,grew,8.992,-21.338
 new_york:4724.03,new_york,New York,Washington Ave & Park Ave,40.69610226,-73.96751037,55.0,39406,-429,37580,grew,5.675,-21.405
 new_york:4727.06,new_york,New York,Summerfield St & Cypress Ave,40.69662,-73.90056,19.0,3891,41,3771,grew,11.306,-21.348
-new_york:4729.01,new_york,New York,Myrtle Ave & Lewis Ave,40.69681963,-73.93756926,23.0,24464,73,28952,shrank,8.194,-21.326
+new_york:4729.01,new_york,New York,Myrtle Ave & Lewis Ave,40.69681963,-73.93756926,22.0,24464,73,28952,shrank,8.194,-21.326
 new_york:4732.04,new_york,New York,Carlton Ave & Park Ave,40.69580705,-73.97355569,23.0,17402,-50,16807,grew,5.167,-21.438
 new_york:4732.08,new_york,New York,Carlton Ave & Flushing Ave,40.697787,-73.973736,46.0,19186,36,19273,shrank,5.152,-21.218
 new_york:4735.03,new_york,New York,Putnam Ave & Wyckoff Ave,40.69811,-73.90904,24.0,10989,-1421,9902,grew,10.593,-21.182
@@ -2389,7 +2389,7 @@ new_york:5167.06,new_york,New York,St James Pl & Pearl St,40.71117416,-74.000165
 new_york:5168.04,new_york,New York,Grove St & Fresh Pond Rd,40.71032,-73.89955,19.0,5404,12,5885,shrank,11.391,-19.827
 new_york:5170.01,new_york,New York,Stagg St & Morgan Ave,40.710681,-73.93372,23.0,11973,179,11128,grew,8.517,-19.787
 new_york:5175.08,new_york,New York,Fulton St & Broadway,40.711066,-74.009447,49.0,63084,259,50551,grew,2.148,-19.744
-new_york:5176.04,new_york,New York,Bleecker St & Forest Ave,40.7107,-73.90525,19.0,5001,14,6201,shrank,10.912,-19.785
+new_york:5176.04,new_york,New York,Bleecker St & Forest Ave,40.7107,-73.90525,0.0,5001,14,6201,shrank,10.912,-19.785
 new_york:5178.06,new_york,New York,Graham Ave & Grand St,40.711863,-73.944024,29.0,44647,75,39511,grew,7.651,-19.656
 new_york:5181.04,new_york,New York,Cherry St,40.71219906,-73.97948148,36.0,24150,2,21733,grew,4.669,-19.619
 new_york:5184.08,new_york,New York,West St & Liberty St,40.711444,-74.014847,48.0,84268,179,92999,shrank,1.694,-19.702
@@ -2432,7 +2432,7 @@ new_york:5279.03,new_york,New York,Centre St & Worth St,40.71494807,-74.00234482
 new_york:5280.03,new_york,New York,Fresh Pond Rd & Eliot Ave,40.71442,-73.90097,20.0,3502,33,4062,shrank,11.272,-19.372
 new_york:5282.02,new_york,New York,Devoe St & Morgan Ave,40.713811,-73.93515,19.0,12642,59,13283,shrank,8.397,-19.44
 new_york:5283.02,new_york,New York,78 Ave & Queens Blvd S,40.7149,-73.83247,29.0,1413,84,0,new,17.033,-19.319
-new_york:5288.08,new_york,New York,Park Pl & Church St,40.71334184275907,-74.00935515761375,54.0,38593,840,31771,grew,2.156,-19.492
+new_york:5288.08,new_york,New York,Park Pl & Church St,40.71334184275907,-74.00935515761375,53.0,38593,840,31771,grew,2.156,-19.492
 new_york:5288.09,new_york,New York,Warren St & W Broadway,40.71473993,-74.00910627,71.0,45550,359,43215,grew,2.177,-19.337
 new_york:5288.12,new_york,New York,Murray St & Greenwich St,40.714851505262516,-74.01122331619263,49.0,40279,669,42103,shrank,1.999,-19.324
 new_york:5289.05,new_york,New York,56 St & Arnold Ave,40.71484,-73.909,21.0,1979,-3,2574,shrank,10.596,-19.325
@@ -2738,7 +2738,7 @@ new_york:5945.03,new_york,New York,62 Ave & 102 St,40.73568,-73.8564,16.0,484,9,
 new_york:5947.04,new_york,New York,W 13 St & 5 Ave,40.735445,-73.99431,43.0,56922,-75,64940,shrank,3.421,-17.038
 new_york:5947.06,new_york,New York,E 15 St & 5 Ave,40.736592,-73.992949,73.0,39762,-163,37445,grew,3.536,-16.911
 new_york:5953.03,new_york,New York,97 St & 57 Ave,40.73727,-73.86415,20.0,2385,37,2192,grew,14.368,-16.836
-new_york:5955.12,new_york,New York,Perry St & Greenwich Ave,40.735918,-74.000939,53.0,50376,293,47097,grew,2.864,-16.986
+new_york:5955.12,new_york,New York,Perry St & Greenwich Ave,40.735918,-74.000939,0.0,50376,293,47097,grew,2.864,-16.986
 new_york:5956.04,new_york,New York,64 St & 51 Ave,40.73577,-73.90184,19.0,2825,49,2420,grew,11.199,-17.002
 new_york:5956.05,new_york,New York,50 Ave & 65 St,40.73707,-73.90077,19.0,4426,72,3737,grew,11.289,-16.858
 new_york:5962.04,new_york,New York,56 Ave & 92 St,40.73649,-73.86995,25.0,2809,79,3353,shrank,13.881,-16.922
