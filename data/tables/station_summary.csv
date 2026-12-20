@@ -2861,7 +2861,7 @@ new_york:6197.08,new_york,New York,E 33 St & 1 Ave,40.74322681432173,-73.9744978
 new_york:6197.11,new_york,New York,2 Ave & E 31 St,40.74299,-73.97711,81.0,78549,-1392,75826,grew,4.868,-16.201
 new_york:6198.03,new_york,New York,Forley St & Lamont Ave,40.74463,-73.87386,21.0,4278,-24,4603,shrank,13.552,-16.019
 new_york:6200.03,new_york,New York,53 St & Roosevelt Ave,40.74462,-73.91143,21.0,3011,-254,4353,shrank,10.392,-16.02
-new_york:6203.02,new_york,New York,Jackson Ave & 46 Rd,40.74524768,-73.94733276,26.0,20285,41,19795,grew,7.372,-15.95
+new_york:6203.02,new_york,New York,Jackson Ave & 46 Rd,40.74524768,-73.94733276,27.0,20285,41,19795,grew,7.372,-15.95
 new_york:6206.08,new_york,New York,E 30 St & Park Ave S,40.74444921,-73.98303529,65.0,56328,-740,53620,grew,4.37,-16.039
 new_york:6207.06,new_york,New York,Judge St & Britton Ave,40.74454,-73.88112,23.0,4269,6,3587,grew,12.941,-16.029
 new_york:6209.05,new_york,New York,43 Ave & 47 St,40.7448062877224,-73.91728967428207,33.0,9681,-1762,9192,grew,9.899,-15.999
@@ -3048,7 +3048,7 @@ new_york:6524.09,new_york,New York,37 Ave & 113 St,40.75475,-73.8549,30.0,915,33
 new_york:6526.01,new_york,New York,W 35 St & 8 Ave,40.752762088742045,-73.99280458705107,57.0,35798,-726,38314,shrank,3.548,-15.116
 new_york:6526.05,new_york,New York,8 Ave & W 38 St,40.75461,-73.99177,65.0,102692,-1110,104833,shrank,3.635,-14.911
 new_york:6527.07,new_york,New York,75 St & Northern Blvd,40.75473,-73.8918,18.0,2143,45,2531,shrank,12.043,-14.898
-new_york:6529.02,new_york,New York,37 Ave & 35 St,40.7531106,-73.9279917,26.0,7390,-351,9138,shrank,8.999,-15.077
+new_york:6529.02,new_york,New York,37 Ave & 35 St,40.7531106,-73.9279917,25.0,7390,-351,9138,shrank,8.999,-15.077
 new_york:6532.06,new_york,New York,E 51 St & 1 Ave,40.75455731,-73.96592976,51.0,44161,-406,46612,shrank,5.808,-14.917
 new_york:6533.02,new_york,New York,37 Ave & 106 St,40.75397,-73.862,19.0,2261,31,2051,grew,14.549,-14.982
 new_york:6535.04,new_york,New York,W 34 St & Hudson Blvd E,40.75516719072139,-74.00059908628464,57.0,69742,-416,76678,shrank,2.892,-14.849
@@ -3059,7 +3059,7 @@ new_york:6541.03,new_york,New York,E 48 St & 3 Ave,40.7546011026,-73.971878855,7
 new_york:6542.05,new_york,New York,99 St & 35 Ave,40.75404,-73.86887,23.0,1731,1,1747,shrank,13.971,-14.974
 new_york:6545.07,new_york,New York,Broadway & 51 St,40.754164,-73.908906,27.0,5049,30,6165,shrank,10.604,-14.96
 new_york:6551.02,new_york,New York,W 44 St & 5 Ave,40.75500254,-73.98014437,68.0,51402,-137,50884,grew,4.613,-14.867
-new_york:6551.11,new_york,New York,E 43 St & Madison Ave,40.75354681867074,-73.97896572947502,55.0,60805,-473,83234,shrank,4.712,-15.029
+new_york:6551.11,new_york,New York,E 43 St & Madison Ave,40.75354681867074,-73.97896572947502,56.0,60805,-473,83234,shrank,4.712,-15.029
 new_york:6551.16,new_york,New York,E 46 St & Madison Ave,40.755393,-73.977601,53.0,42704,-458,22969,grew,4.827,-14.824
 new_york:6552.07,new_york,New York,34 Ave & 89 St,40.75437,-73.87833,27.0,11892,-50,12217,shrank,13.176,-14.938
 new_york:6554.05,new_york,New York,34 Ave & 48 St,40.75388,-73.914952,25.0,6687,39,7399,shrank,10.096,-14.992
