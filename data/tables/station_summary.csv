@@ -962,7 +962,7 @@ chicago:CHI00570,chicago,Chicago,Troy St & Elston Ave,41.94524356848,-87.7066499
 chicago:CHI00571,chicago,Chicago,Broadway & Thorndale Ave,41.98974251144,-87.6601406209,19.0,7118,124,4453,grew,10.154,-7.519
 chicago:CHI00572,chicago,Chicago,Hoyne Ave & 47th St,41.808227,-87.67718,11.0,400,-32,345,grew,8.746,-27.667
 chicago:CHI00574,chicago,Chicago,Griffin Museum of Science and Industry,41.79172820953,-87.583945009,27.0,5542,-452,4115,grew,16.448,-29.499
-chicago:CHI00575,chicago,Chicago,Larrabee St & Division St,41.90348607004,-87.6433534936,15.0,10699,-468,7007,grew,11.54,-17.094
+chicago:CHI00575,chicago,Chicago,Larrabee St & Division St,41.90348607004,-87.6433534936,24.0,10699,-468,7007,grew,11.54,-17.094
 chicago:CHI00576,chicago,Chicago,Western Ave & Walton St,41.89841768945,-87.6865960164,11.0,5219,-173,3815,grew,7.968,-17.656
 chicago:CHI00577,chicago,Chicago,Kimball Ave & Belmont Ave,41.93939395344302,-87.71206766366959,15.0,4372,100,2664,grew,5.864,-13.108
 chicago:CHI00578,chicago,Chicago,Fairfield Ave & Roosevelt Rd,41.866624,-87.694521,11.0,393,16,249,grew,7.313,-21.185
@@ -1824,7 +1824,7 @@ new_york:3707.01,new_york,New York,23 St & 3 Ave,40.662611,-73.998623,24.0,2369,
 new_york:3710.07,new_york,New York,Lefferts Ave & Schenectady Ave,40.66343,-73.93472,27.0,7689,68,7188,grew,8.433,-25.032
 new_york:3717.01,new_york,New York,Livonia Ave & Mother Gaston Blvd,40.663,-73.90531,18.0,333,-2,0,new,10.907,-25.08
 new_york:3719.02,new_york,New York,Lefferts Ave & Albany Ave,40.66288,-73.94019,24.0,8005,-9,7065,grew,7.973,-25.093
-new_york:3722.04,new_york,New York,Prospect Park West & 8 St,40.66514681533792,-73.97637605667114,25.0,39320,-125,38169,grew,4.93,-24.841
+new_york:3722.04,new_york,New York,Prospect Park West & 8 St,40.66514681533792,-73.97637605667114,24.0,39320,-125,38169,grew,4.93,-24.841
 new_york:3726.02,new_york,New York,Dumont Ave & Thomas S. Boyland St,40.66357,-73.91227,17.0,625,14,0,new,10.321,-25.016
 new_york:3728.04,new_york,New York,Empire Blvd & New York Ave,40.66403,-73.94769,23.0,4023,50,3872,grew,7.342,-24.965
 new_york:3728.05,new_york,New York,New York Ave & Montgomery St,40.66509,-73.94824,20.0,5775,52,4562,grew,7.296,-24.848
@@ -2722,7 +2722,7 @@ new_york:5914.09,new_york,New York,6 Ave & W 9 St,40.734352,-73.999108,39.0,2835
 new_york:5917.02,new_york,New York,Bradley Ave & Greenpoint Ave,40.73565914819229,-73.93478840589523,0.0,3938,61,4666,shrank,8.427,-17.015
 new_york:5920.03,new_york,New York,94 St & 57 Ave,40.73628,-73.86752,25.0,2526,105,2617,shrank,14.085,-16.946
 new_york:5922.04,new_york,New York,Greenwich St & Perry St,40.73498,-74.00697,45.0,55575,-267,54529,grew,2.357,-17.09
-new_york:5922.07,new_york,New York,Perry St & Bleecker St,40.73535398,-74.00483091,35.0,43593,46,59290,shrank,2.537,-17.048
+new_york:5922.07,new_york,New York,Perry St & Bleecker St,40.73535398,-74.00483091,34.0,43593,46,59290,shrank,2.537,-17.048
 new_york:5922.08,new_york,New York,Bank St & Hudson St,40.73652889,-74.00618026,27.0,36995,66,33083,grew,2.423,-16.918
 new_york:5923.02,new_york,New York,51 Ave & 61 St,40.73568,-73.90387,0.0,1815,92,2382,shrank,11.028,-17.012
 new_york:5929.01,new_york,New York,E 23 St & 1 Ave,40.736502,-73.97809472,27.0,54562,332,62049,shrank,4.785,-16.921
@@ -2807,7 +2807,7 @@ new_york:6107.08,new_york,New York,W 17 St & 7 Ave,40.740564236339516,-73.998525
 new_york:6108.03,new_york,New York,69 St & 43 Ave,40.74179,-73.89564,19.0,3834,16,4067,shrank,11.72,-16.334
 new_york:6110.01,new_york,New York,34 St & 48 Ave,40.740821207823245,-73.93147185444832,25.0,3056,-294,2594,grew,8.706,-16.442
 new_york:6113.07,new_york,New York,51 Ave & Junction Blvd,40.74087,-73.86772,19.0,1358,43,1585,shrank,14.068,-16.436
-new_york:6115.06,new_york,New York,Hudson St & W 13 St,40.74005708567285,-74.0052741765976,0.0,57888,257,70692,shrank,2.499,-16.526
+new_york:6115.06,new_york,New York,Hudson St & W 13 St,40.74005708567285,-74.0052741765976,42.0,57888,257,70692,shrank,2.499,-16.526
 new_york:6115.09,new_york,New York,W 15 St & 10 Ave,40.742753828659026,-74.00747358798981,57.0,14005,67,41428,shrank,2.314,-16.227
 new_york:6116.03,new_york,New York,61 St & Queens Blvd,40.74091,-73.90273,27.0,10566,52,8606,grew,11.124,-16.432
 new_york:6119.01,new_york,New York,49 Ave & 27 St,40.74113,-73.942518,25.0,2367,34,2633,shrank,7.777,-16.407
@@ -3018,7 +3018,7 @@ new_york:6464.08,new_york,New York,E 45 St & 3 Ave,40.75255434,-73.97282625,46.0
 new_york:6464.09,new_york,New York,E 44 St & Lexington Ave,40.752643,-73.974996,49.0,66345,-1052,68586,shrank,5.046,-15.129
 new_york:6465.04,new_york,New York,95 St & 35 Ave,40.75301,-73.87266,23.0,3469,-46,2786,grew,13.653,-15.089
 new_york:6468.01,new_york,New York,54 St & 37 Ave,40.75098,-73.90799,25.0,2559,-154,1856,grew,10.681,-15.314
-new_york:6471.02,new_york,New York,21 St & Queens Plaza North,40.75325964,-73.94335788,23.0,15385,6,17823,shrank,7.707,-15.061
+new_york:6471.02,new_york,New York,21 St & Queens Plaza North,40.75325964,-73.94335788,35.0,15385,6,17823,shrank,7.707,-15.061
 new_york:6474.11,new_york,New York,E 40 St & 5 Ave,40.752062307,-73.9816324043,93.0,75638,-780,79084,shrank,4.488,-15.194
 new_york:6475.07,new_york,New York,86 St & 35 Ave,40.7523,-73.88093,21.0,4771,-3,5738,shrank,12.957,-15.167
 new_york:6483.06,new_york,New York,W 36 St & 7 Ave,40.752149,-73.989539,0.0,47153,41,43837,grew,3.823,-15.184
@@ -3128,7 +3128,7 @@ new_york:6660.05,new_york,New York,99 St & 32 Ave,40.75896,-73.86976,20.0,1629,-
 new_york:6660.07,new_york,New York,96 St & Northern Blvd,40.75712,-73.8722,20.0,3526,-23,3493,grew,13.691,-14.632
 new_york:6662.01,new_york,New York,49 St & 31 Ave,40.758057,-73.909831,19.0,8492,10,8764,shrank,10.526,-14.528
 new_york:6662.09,new_york,New York,51 St & Hobart St,40.75767234025041,-73.90769943594933,23.0,5435,33,5828,shrank,10.706,-14.571
-new_york:6664.05,new_york,New York,40 Ave & 9 St,40.75742,-73.945133,18.0,7643,45,7499,grew,7.557,-14.599
+new_york:6664.05,new_york,New York,40 Ave & 9 St,40.75742,-73.945133,19.0,7643,45,7499,grew,7.557,-14.599
 new_york:6667.12,new_york,New York,W 47 St & 6 Ave,40.758154,-73.981957,68.0,37689,-144,16744,grew,4.46,-14.518
 new_york:6668.06,new_york,New York,90 St & 32 Ave,40.75836,-73.87824,20.0,4283,-74,4642,shrank,13.183,-14.495
 new_york:6670.03,new_york,New York,43 St & Broadway,40.7577284,-73.9166368,25.0,11289,46,10896,grew,9.954,-14.565
@@ -3221,7 +3221,7 @@ new_york:6847.02,new_york,New York,Broadway & W 56 St,40.765265,-73.981923,,1106
 new_york:6847.05,new_york,New York,7 Ave & W 55 St,40.764126,-73.980973,67.0,54760,-507,46153,grew,4.543,-13.855
 new_york:6848.04,new_york,New York,88 St & Astoria Blvd,40.76424,-73.8812,20.0,1993,34,1883,grew,12.934,-13.842
 new_york:6850.01,new_york,New York,38 St & 30 Ave,40.764174520197685,-73.91583994030952,0.0,12329,-100,23601,shrank,10.021,-13.849
-new_york:6854.05,new_york,New York,W 50 St & 9 Ave,40.763604677958625,-73.98917958140373,18.0,48457,-543,52880,shrank,3.853,-13.913
+new_york:6854.05,new_york,New York,W 50 St & 9 Ave,40.763604677958625,-73.98917958140373,30.0,48457,-543,52880,shrank,3.853,-13.913
 new_york:6855.02,new_york,New York,81 St & 24 Ave,40.76466,-73.88803,19.0,1830,15,1553,grew,12.36,-13.795
 new_york:6857.09,new_york,New York,31 Ave & 30 St,40.7647,-73.9240312,21.0,22722,59,20924,grew,9.332,-13.791
 new_york:6860.12,new_york,New York,E 65 St & 2 Ave,40.76471851944339,-73.96222069859505,48.0,41105,-103,36725,grew,6.12,-13.789
@@ -3516,7 +3516,7 @@ new_york:7783.18,new_york,New York,Broadway & W 122 St,40.8120562,-73.9612547,33
 new_york:7788.13,new_york,New York,Southern Blvd & E 149 St,40.811892,-73.904192,,5853,2,7563,shrank,11.001,-8.553
 new_york:7790.04,new_york,New York,Lenox Ave & W 133 St,40.81296,-73.941878,0.0,9535,15,12007,shrank,7.831,-8.434
 new_york:7793.02,new_york,New York,E 149 St & Eagle Ave,40.814046,-73.91186,19.0,2756,63,4233,shrank,10.356,-8.314
-new_york:7795.09,new_york,New York,Frederick Douglass Blvd & W 129 St,40.8125511,-73.9492286,27.0,11688,70,12320,shrank,7.213,-8.48
+new_york:7795.09,new_york,New York,Frederick Douglass Blvd & W 129 St,40.8125511,-73.9492286,26.0,11688,70,12320,shrank,7.213,-8.48
 new_york:7798.02,new_york,New York,Willis Ave & E 143 St,40.812299,-73.92037,23.0,4134,23,4258,shrank,9.64,-8.508
 new_york:7800.03,new_york,New York,Amsterdam Ave & W 125 St,40.813358,-73.956461,39.0,13559,0,12444,grew,6.605,-8.39
 new_york:7803.02,new_york,New York,E 138 St & Park Ave,40.81263616769319,-73.92924964427948,21.0,9208,41,7546,grew,8.893,-8.47
@@ -4484,7 +4484,7 @@ san_francisco:SF-Q23-3,san_francisco,San Francisco,24th St BART,37.7519917429180
 san_francisco:SF-Q24,san_francisco,San Francisco,Parque Ninos Unidos,37.75446979840307,-122.41324959250197,23.0,13684,-786,10631,grew,8.438,-13.905
 san_francisco:SF-Q26,san_francisco,San Francisco,23rd St at San Bruno Ave,37.75452190090258,-122.40403879371094,15.0,9274,-703,7878,grew,9.246,-13.9
 san_francisco:SF-Q3,san_francisco,San Francisco,Ortega St at 40th Ave,37.751471937685125,-122.49855753927035,23.0,1138,-27,1038,grew,0.953,-14.238
-san_francisco:SF-Q30,san_francisco,San Francisco,23rd St at Tennessee St,37.755367132158526,-122.38879501819609,29.0,15990,765,13075,grew,10.583,-13.806
+san_francisco:SF-Q30,san_francisco,San Francisco,23rd St at Tennessee St,37.755367132158526,-122.38879501819609,31.0,15990,765,13075,grew,10.583,-13.806
 san_francisco:SF-Q4,san_francisco,San Francisco,37th Ave at Ortega St,37.75173717215301,-122.49560004673242,19.0,1009,-68,1125,shrank,1.213,-14.209
 san_francisco:SF-R1,san_francisco,San Francisco,Quintara St at Great Highway,37.74732995515812,-122.50753516831912,15.0,1844,52,1444,grew,0.166,-14.698
 san_francisco:SF-R19,san_francisco,San Francisco,Jersey St at Castro St,37.75056,-122.43377,19.0,9677,-273,8313,grew,6.637,-14.339
@@ -5074,7 +5074,7 @@ washington:31708,washington,Washington DC,Anacostia Ave & Benning Rd NE / River 
 washington:31710,washington,Washington DC,Nannie Helen Burroughs Ave & 49th St NE,38.898536,-76.931862,11.0,533,21,403,grew,40.776,-23.553
 washington:31711,washington,Washington DC,Deanwood Rec Center,38.908473,-76.933099,15.0,616,24,420,grew,40.669,-22.45
 washington:31712,washington,Washington DC,Oklahoma Ave & D St NE,38.894474,-76.974828,19.0,5094,77,4765,grew,37.064,-24.004
-washington:31715,washington,Washington DC,37th & Ely Pl SE,38.883132,-76.950009,15.0,224,2,322,shrank,39.208,-25.263
+washington:31715,washington,Washington DC,37th & Ely Pl SE,38.883132,-76.950009,11.0,224,2,322,shrank,39.208,-25.263
 washington:31716,washington,Washington DC,Kingman Island/The Fields at RFK,38.89595455700754,-76.9678448436025,15.0,1393,42,1772,shrank,37.668,-23.84
 washington:31717,washington,Washington DC,Kenilworth Terr & Hayes St. NE,38.90046848783359,-76.9472873210907,11.0,626,14,772,shrank,39.444,-23.339
 washington:31719,washington,Washington DC,Oklahoma Ave & Benning Rd NE,38.8974996,-76.9695094,15.0,2058,36,2160,shrank,37.524,-23.669
