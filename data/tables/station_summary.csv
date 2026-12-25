@@ -2392,7 +2392,7 @@ new_york:5175.08,new_york,New York,Fulton St & Broadway,40.711066,-74.009447,49.
 new_york:5176.04,new_york,New York,Bleecker St & Forest Ave,40.7107,-73.90525,0.0,5001,14,6201,shrank,10.912,-19.785
 new_york:5178.06,new_york,New York,Graham Ave & Grand St,40.711863,-73.944024,29.0,44647,75,39511,grew,7.651,-19.656
 new_york:5181.04,new_york,New York,Cherry St,40.71219906,-73.97948148,36.0,24150,2,21733,grew,4.669,-19.619
-new_york:5184.08,new_york,New York,West St & Liberty St,40.711444,-74.014847,15.0,84268,179,92999,shrank,1.694,-19.702
+new_york:5184.08,new_york,New York,West St & Liberty St,40.711444,-74.014847,48.0,84268,179,92999,shrank,1.694,-19.702
 new_york:5187.03,new_york,New York,Hope St & Union Ave,40.71167351,-73.95141312,37.0,56301,129,56001,grew,7.029,-19.677
 new_york:5190.07,new_york,New York,Madison St & Clinton St,40.71269042,-73.98776323,39.0,16829,82,20788,shrank,3.972,-19.564
 new_york:5190.09,new_york,New York,Clinton St & Cherry St,40.711471394469264,-73.98672603070736,49.0,30771,90,36615,shrank,4.059,-19.699
@@ -2498,7 +2498,7 @@ new_york:5409.02,new_york,New York,Page Pl & Grand Ave,40.71798,-73.91818,21.0,2
 new_york:5411.07,new_york,New York,Union Ave & N 12 St,40.71924,-73.95242,,21589,110,42757,shrank,6.945,-18.837
 new_york:5411.08,new_york,New York,Driggs Ave & N 9 St,40.71816969454208,-73.95520135760307,51.0,60096,1661,55105,grew,6.711,-18.956
 new_york:5411.10,new_york,New York,Driggs Ave & N 12 St,40.720251,-73.952932,39.0,8624,54,0,new,6.901,-18.725
-new_york:5414.06,new_york,New York,Allen St & Rivington St,40.72019576,-73.98997825,42.0,78585,-102,79380,shrank,3.786,-18.731
+new_york:5414.06,new_york,New York,Allen St & Rivington St,40.72019576,-73.98997825,41.0,78585,-102,79380,shrank,3.786,-18.731
 new_york:5414.07,new_york,New York,Delancey St & Eldridge St,40.719383,-73.991479,31.0,28794,98,27260,grew,3.659,-18.821
 new_york:5419.04,new_york,New York,N 5 St & Wythe Ave,40.718389,-73.961501,39.0,47215,469,55367,shrank,6.181,-18.932
 new_york:5422.04,new_york,New York,Howard St & Lafayette St,40.71910537,-73.99973337,39.0,46846,-243,47805,shrank,2.965,-18.852
@@ -2874,7 +2874,7 @@ new_york:6216.01,new_york,New York,74 St & Woodside Ave,40.74325,-73.89079,19.0,
 new_york:6218.04,new_york,New York,39 St & Queens Blvd,40.74431,-73.92601,21.0,8997,-189,5309,grew,9.166,-16.054
 new_york:6222.04,new_york,New York,Corona Ave & 102 St,40.74419,-73.8619,21.0,1972,40,1651,grew,14.558,-16.068
 new_york:6224.03,new_york,New York,W 22 St & 8 Ave,40.74475148,-73.99915362,66.0,56663,280,69334,shrank,3.014,-16.005
-new_york:6224.05,new_york,New York,W 20 St & 8 Ave,40.74345335,-74.00004031,84.0,68336,674,66219,grew,2.939,-16.149
+new_york:6224.05,new_york,New York,W 20 St & 8 Ave,40.74345335,-74.00004031,83.0,68336,674,66219,grew,2.939,-16.149
 new_york:6224.06,new_york,New York,8 Ave & W 24 St,40.74591072834279,-73.99807110428809,39.0,63854,-541,41152,grew,3.105,-15.877
 new_york:6225.03,new_york,New York,41 Ave & 67 St,40.74446,-73.89764,20.0,2918,-37,2266,grew,11.552,-16.038
 new_york:6227.02,new_york,New York,31 St & Thomson Ave,40.74469738,-73.93540375,47.0,6477,-308,6500,shrank,8.376,-16.011
@@ -3018,7 +3018,7 @@ new_york:6464.08,new_york,New York,E 45 St & 3 Ave,40.75255434,-73.97282625,46.0
 new_york:6464.09,new_york,New York,E 44 St & Lexington Ave,40.752643,-73.974996,49.0,66345,-1052,68586,shrank,5.046,-15.129
 new_york:6465.04,new_york,New York,95 St & 35 Ave,40.75301,-73.87266,23.0,3469,-46,2786,grew,13.653,-15.089
 new_york:6468.01,new_york,New York,54 St & 37 Ave,40.75098,-73.90799,25.0,2559,-154,1856,grew,10.681,-15.314
-new_york:6471.02,new_york,New York,21 St & Queens Plaza North,40.75325964,-73.94335788,35.0,15385,6,17823,shrank,7.707,-15.061
+new_york:6471.02,new_york,New York,21 St & Queens Plaza North,40.75325964,-73.94335788,19.0,15385,6,17823,shrank,7.707,-15.061
 new_york:6474.11,new_york,New York,E 40 St & 5 Ave,40.752062307,-73.9816324043,93.0,75638,-780,79084,shrank,4.488,-15.194
 new_york:6475.07,new_york,New York,86 St & 35 Ave,40.7523,-73.88093,21.0,4771,-3,5738,shrank,12.957,-15.167
 new_york:6483.06,new_york,New York,W 36 St & 7 Ave,40.752149,-73.989539,0.0,47153,41,43837,grew,3.823,-15.184
@@ -3459,7 +3459,7 @@ new_york:7643.18,new_york,New York,Adam Clayton Powell Blvd & W 115 St,40.802535
 new_york:7646.04,new_york,New York,W 110 St & Amsterdam Ave,40.802692,-73.96295,45.0,35722,46,38460,shrank,6.059,-9.574
 new_york:7648.16,new_york,New York,2 Ave & E 125 St,40.802554,-73.933509,28.0,15416,119,15335,grew,8.535,-9.589
 new_york:7650.05,new_york,New York,West End Ave & W 107 St,40.8021174,-73.9681805305,31.0,30591,-472,29972,grew,5.619,-9.638
-new_york:7652.04,new_york,New York,Lexington Ave & E 120 St,40.8013066,-73.9398167,24.0,10105,47,10467,shrank,8.005,-9.728
+new_york:7652.04,new_york,New York,Lexington Ave & E 120 St,40.8013066,-73.9398167,23.0,10105,47,10467,shrank,8.005,-9.728
 new_york:7654.04,new_york,New York,E 138 St & Willow Ave,40.804168,-73.911545,18.0,2705,44,2358,grew,10.382,-9.41
 new_york:7655.22,new_york,New York,Lenox Ave & W 117 St,40.8025566,-73.9490782,45.0,23605,67,32808,shrank,7.226,-9.589
 new_york:7657.03,new_york,New York,St Ann's Ave & Bruckner Blvd,40.803399,-73.919763,17.0,6012,101,3366,grew,9.691,-9.495
@@ -4263,7 +4263,7 @@ san_francisco:SF-F30-1,san_francisco,San Francisco,The Embarcadero at Steuart St
 san_francisco:SF-F30-2,san_francisco,San Francisco,Spear St at Folsom St,37.7896297,-122.39033527452119,35.0,18151,246,13048,grew,10.448,-10.003
 san_francisco:SF-F30-3,san_francisco,San Francisco,Folsom St at Main St,37.789073448898485,-122.39217904005017,22.0,18016,351,16401,grew,10.286,-10.064
 san_francisco:SF-F9,san_francisco,San Francisco,18th Ave at California St,37.785111,-122.477667,23.0,3930,-179,4102,shrank,2.786,-10.504
-san_francisco:SF-G10-1,san_francisco,San Francisco,Funston Ave at Clement St,37.78244163642955,-122.47198741577117,27.0,4330,-85,4218,grew,3.284,-10.801
+san_francisco:SF-G10-1,san_francisco,San Francisco,Funston Ave at Clement St,37.78244163642955,-122.47198741577117,26.0,4330,-85,4218,grew,3.284,-10.801
 san_francisco:SF-G10-2,san_francisco,San Francisco,14th Ave at Geary Blvd,37.780364,-122.4728095,21.0,4795,-242,3486,grew,3.212,-11.031
 san_francisco:SF-G11,san_francisco,San Francisco,9th Ave at Geary Blvd,37.781840715520495,-122.46763586997984,27.0,7394,-110,5508,grew,3.666,-10.867
 san_francisco:SF-G12,san_francisco,San Francisco,7th Ave at Clement St,37.78243851977672,-122.4653774499893,24.0,13577,501,9961,grew,3.864,-10.801
