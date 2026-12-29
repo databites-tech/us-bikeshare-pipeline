@@ -184,7 +184,7 @@ boston:C32043,boston,Boston,Bluebikes,C32043,Talbot Ave At Blue Hill Ave,42.2945
 boston:C32044,boston,Boston,Bluebikes,C32044,Blue Hill Ave at Almont St,42.274620671812244,-71.09372552493369,19.0,,True,2024-10-01,2026-11-01,548.0,239.0,e32c0bb9-e85b-4764-b0fb-5c582cfd3a90
 boston:C32045,boston,Boston,Bluebikes,C32045,Mattapan T Stop,42.267902,-71.093641,15.0,,True,2024-10-01,2026-11-01,1713.0,908.0,b5894555-30a3-46db-918a-fdeb083d6001
 boston:C32046,boston,Boston,Bluebikes,C32046,Roslindale Village - Washington St,42.28630716010807,-71.12820532182013,15.0,,True,2024-10-01,2026-11-01,3007.0,1429.0,aa964f5b-fadf-4fc1-8c91-84ee36e15f0d
-boston:C32047,boston,Boston,Bluebikes,C32047,Roslindale Village - South St,42.287072,-71.127754,13.0,,True,2024-10-01,2026-11-01,3650.0,1761.0,5b1d2661-8a93-4f14-b242-ebc52792f951
+boston:C32047,boston,Boston,Bluebikes,C32047,Roslindale Village - South St,42.287072,-71.127754,15.0,,True,2024-10-01,2026-11-01,3650.0,1761.0,5b1d2661-8a93-4f14-b242-ebc52792f951
 boston:C32048,boston,Boston,Bluebikes,C32048,Archdale Rd at Washington St,42.29266592872725,-71.12119538714069,15.0,,True,2024-10-01,2026-11-01,2094.0,860.0,1ef9964d-47ac-4cd4-916e-7c006fa1e605
 boston:C32049,boston,Boston,Bluebikes,C32049,Thetford Ave at Norfolk St,42.286101,-71.07925,,,False,2024-10-01,2026-11-01,1246.0,498.0,
 boston:C32050,boston,Boston,Bluebikes,C32050,Mattapan Library,42.2773889,-71.09325,15.0,,True,2024-10-01,2026-11-01,887.0,381.0,b995a0b4-fc26-4661-9bc8-e166d648edfd
@@ -558,7 +558,7 @@ boston:S32007,boston,Boston,Bluebikes,S32007,Ball Sq,42.39936816059618,-71.11111
 boston:S32008,boston,Boston,Bluebikes,S32008,Powder House Circle - Nathan Tufts Park,42.400877,-71.116772,15.0,,True,2024-10-01,2026-11-01,10223.0,4710.0,f834b50a-0de8-11e7-991c-3863bb43a7d0
 boston:S32009,boston,Boston,Bluebikes,S32009,Packard Ave at Powderhouse Blvd,42.40449,-71.123413,15.0,,True,2024-10-01,2026-11-01,10928.0,4854.0,f834c6f5-0de8-11e7-991c-3863bb43a7d0
 boston:S32010,boston,Boston,Bluebikes,S32010,Clarendon Hill at Broadway,42.40573,-71.13188,15.0,,True,2024-10-01,2026-11-01,7991.0,3630.0,f834c7a9-0de8-11e7-991c-3863bb43a7d0
-boston:S32011,boston,Boston,Bluebikes,S32011,Teele Square,42.40087950159558,-71.12590793383788,14.0,,True,2024-10-01,2026-11-01,13665.0,6303.0,f834caf2-0de8-11e7-991c-3863bb43a7d0
+boston:S32011,boston,Boston,Bluebikes,S32011,Teele Square,42.40087950159558,-71.12590793383788,15.0,,True,2024-10-01,2026-11-01,13665.0,6303.0,f834caf2-0de8-11e7-991c-3863bb43a7d0
 boston:S32013,boston,Boston,Bluebikes,S32013,Magoun Square at Trum Field,42.39778339961249,-71.10594004465383,19.0,,True,2024-10-01,2026-11-01,10471.0,5120.0,f834f8ca-0de8-11e7-991c-3863bb43a7d0
 boston:S32014,boston,Boston,Bluebikes,S32014,Broadway St at Mt Pleasant St,42.386141411639564,-71.07828140258789,19.0,,True,2024-10-01,2026-11-01,12075.0,5495.0,f8352068-0de8-11e7-991c-3863bb43a7d0
 boston:S32015,boston,Boston,Bluebikes,S32015,Foss Park,42.39108438146733,-71.09039425849915,15.0,,True,2024-10-01,2026-11-01,13858.0,6932.0,f8351dc2-0de8-11e7-991c-3863bb43a7d0
@@ -2403,7 +2403,7 @@ chicago:CHI00559,chicago,Chicago,Divvy,CHI00559,Lake Park Ave & 53rd St,41.79949
 chicago:CHI00560,chicago,Chicago,Divvy,CHI00560,Calumet Ave & 21st St,41.85418424947,-87.6191537415,15.0,,True,2025-06-01,2026-11-01,8613.0,4998.0,a3ac8dfb-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00561,chicago,Chicago,Divvy,CHI00561,Stony Island Ave & 67th St,41.77345849948,-87.5853397391,11.0,,True,2025-06-01,2026-11-01,520.0,308.0,a3a54cdb-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00562,chicago,Chicago,Divvy,CHI00562,Clark St & Montrose Ave,41.961588,-87.666036,19.0,,True,2025-06-01,2026-11-01,12335.0,7184.0,a3a84fb8-a135-11e9-9cda-0a87ae2ba916
-chicago:CHI00563,chicago,Chicago,Divvy,CHI00563,Broadway & Granville Ave,41.9947796884,-87.6602845349,23.0,,True,2025-06-01,2026-11-01,12203.0,7346.0,a3af1767-a135-11e9-9cda-0a87ae2ba916
+chicago:CHI00563,chicago,Chicago,Divvy,CHI00563,Broadway & Granville Ave,41.9947796884,-87.6602845349,15.0,,True,2025-06-01,2026-11-01,12203.0,7346.0,a3af1767-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00564,chicago,Chicago,Divvy,CHI00564,MLK Jr Dr & 63rd St,41.78008063659,-87.6159428567,11.0,,True,2025-06-01,2026-11-01,298.0,180.0,a3ada52f-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00565,chicago,Chicago,Divvy,CHI00565,Stony Island Ave & 75th St,41.7586696704,-87.586882871,11.0,,True,2025-06-01,2026-11-01,440.0,271.0,a3a98e37-a135-11e9-9cda-0a87ae2ba916
 chicago:CHI00566,chicago,Chicago,Divvy,CHI00566,Dorchester Ave & 63rd St,41.7804056457,-87.5914159893,11.0,,True,2025-06-01,2026-11-01,1333.0,769.0,a3ad9ad9-a135-11e9-9cda-0a87ae2ba916
@@ -4630,7 +4630,7 @@ new_york:3166.03,new_york,New York,Citi Bike,3166.03,Albemarle Rd & McDonald Ave
 new_york:3169.07,new_york,New York,Citi Bike,3169.07,53 St & 4 Ave,40.644862,-74.014531,25.0,NYC District,True,2024-10-01,2026-11-01,13498.0,6999.0,2ad41c1f-5636-4a63-ad52-761e2613061a
 new_york:3172.01,new_york,New York,Citi Bike,3172.01,Tilden Ave & Nostrand Ave,40.64683,-73.94933,22.0,NYC District,True,2024-10-01,2026-11-01,4218.0,1477.0,1815968147129520346
 new_york:3178.02,new_york,New York,Citi Bike,3178.02,57 St & 1 Ave,40.646377,-74.023087,27.0,NYC District,True,2024-10-01,2026-11-01,5478.0,2957.0,160e21da-6dd2-47ff-8385-e13c8cdce4fa
-new_york:3180.02,new_york,New York,Citi Bike,3180.02,Beverley Rd & Flatbush Ave,40.64499,-73.95818,30.0,NYC District,True,2024-10-01,2026-11-01,14496.0,5713.0,1814907062275537820
+new_york:3180.02,new_york,New York,Citi Bike,3180.02,Beverley Rd & Flatbush Ave,40.64499,-73.95818,29.0,NYC District,True,2024-10-01,2026-11-01,14496.0,5713.0,1814907062275537820
 new_york:3180.09,new_york,New York,Citi Bike,3180.09,Albemarle Rd & E 21 St,40.64741,-73.95933,21.0,NYC District,True,2024-10-01,2026-11-01,11890.0,5682.0,1814906873296976512
 new_york:3184.07,new_york,New York,Citi Bike,3184.07,New Utrecht Ave & 9 Ave,40.646249287052434,-73.99452600971485,19.0,NYC District,True,2025-11-01,2026-11-01,7434.0,7177.0,2226031221020418718
 new_york:3184.07_OLD,new_york,New York,Citi Bike,3184.07_OLD,New Utrecht Ave & 9 Ave,40.646249,-73.994526,,,False,2026-06-01,2026-06-01,84.0,84.0,
@@ -4981,7 +4981,7 @@ new_york:4105.01,new_york,New York,Citi Bike,4105.01,Pacific St & Ralph Ave,40.6
 new_york:4107.05,new_york,New York,Citi Bike,4107.05,Franklin Ave & St Marks Ave,40.6758324,-73.9561677,29.0,NYC District,True,2024-10-01,2026-11-01,62744.0,25299.0,66f68197-4897-4576-896a-48e0312104c5
 new_york:4107.13,new_york,New York,Citi Bike,4107.13,Dean St & Franklin Ave,40.67759206937376,-73.955637216568,21.0,NYC District,True,2024-10-01,2026-11-01,76593.0,35604.0,26176e86-8362-4c91-a693-6aa3f9ce0b73
 new_york:4110.1,new_york,New York,Citi Bike,4110.1,3 St & Hoyt St,40.677729,-73.993641,,,False,2024-10-01,2025-05-01,569.0,0.0,
-new_york:4110.10,new_york,New York,Citi Bike,4110.10,3 St & Hoyt St,40.6777287,-73.99364123,53.0,NYC District,True,2024-10-01,2026-11-01,29818.0,10990.0,66de2b2f-0aca-11e7-82f6-3863bb44ef7c
+new_york:4110.10,new_york,New York,Citi Bike,4110.10,3 St & Hoyt St,40.6777287,-73.99364123,52.0,NYC District,True,2024-10-01,2026-11-01,29818.0,10990.0,66de2b2f-0aca-11e7-82f6-3863bb44ef7c
 new_york:4111.04,new_york,New York,Citi Bike,4111.04,Fulton St & Van Siclen Ave,40.67811,-73.89159,16.0,NYC District,True,2026-08-01,2026-11-01,362.0,362.0,2250948126513942572
 new_york:4113.01,new_york,New York,Citi Bike,4113.01,Pacific St & Rochester Ave,40.67639,-73.92748,19.0,NYC District,True,2024-10-01,2026-11-01,5414.0,2391.0,b930dd82-92d0-4d86-b896-7d8b827c2d5f
 new_york:4116.08,new_york,New York,Citi Bike,4116.08,Prospect Pl & Underhill Ave,40.6769694,-73.96579,23.0,NYC District,True,2024-10-01,2026-11-01,49385.0,23047.0,69f84045-48f9-4c6c-90d3-0503e5ed39e9
@@ -5626,7 +5626,7 @@ new_york:5558.04,new_york,New York,Citi Bike,5558.04,Wythe Ave & N 13 St,40.7227
 new_york:5561.04,new_york,New York,Citi Bike,5561.04,Mott St & Prince St,40.72317958,-73.99480012,39.0,NYC District,True,2024-10-01,2026-11-01,162470.0,72219.0,66db4158-0aca-11e7-82f6-3863bb44ef7c
 new_york:5561.06,new_york,New York,Citi Bike,5561.06,Lafayette St & Jersey St,40.724561,-73.995653,,,False,2024-10-01,2026-06-01,145161.0,34479.0,
 new_york:5561.08,new_york,New York,Citi Bike,5561.08,Lafayette St & Jersey St,40.72430527,-73.99600983,60.0,NYC District,True,2026-07-01,2026-11-01,40644.0,40644.0,66de6dc1-0aca-11e7-82f6-3863bb44ef7c
-new_york:5569.06,new_york,New York,Citi Bike,5569.06,W Broadway & Spring St,40.72494672359416,-74.00165855884552,99.0,NYC District,True,2024-10-01,2026-11-01,115547.0,55192.0,bde94a25-6089-4490-af3a-8cc5702230b8
+new_york:5569.06,new_york,New York,Citi Bike,5569.06,W Broadway & Spring St,40.72494672359416,-74.00165855884552,48.0,NYC District,True,2024-10-01,2026-11-01,115547.0,55192.0,bde94a25-6089-4490-af3a-8cc5702230b8
 new_york:5569.07,new_york,New York,Citi Bike,5569.07,W Broadway & Watts St,40.72323,-74.00314,51.0,NYC District,True,2024-10-01,2026-11-01,97645.0,47208.0,7d5fa1f0-4069-4d5d-b735-5d500597394a
 new_york:5570.04,new_york,New York,Citi Bike,5570.04,Grand Ave & Remsen Pl,40.72353,-73.89967,21.0,NYC District,True,2024-10-01,2026-11-01,8031.0,3839.0,9ea2afff-a146-4824-89b6-39d5bdfac795
 new_york:5572.07,new_york,New York,Citi Bike,5572.07,Van Dam St & Meeker Ave,40.72532,-73.9368,31.0,NYC District,True,2024-10-01,2026-11-01,21761.0,10607.0,1808184356986544410
@@ -6081,7 +6081,7 @@ new_york:6441.11,new_york,New York,Citi Bike,6441.11,Broadway & W 36 St,40.75122
 new_york:6442.08,new_york,New York,Citi Bike,6442.08,81 St & 35 Ave,40.75179,-73.88568,25.0,NYC District,True,2024-10-01,2026-11-01,14982.0,6308.0,1838617691511229014
 new_york:6448.07,new_york,New York,Citi Bike,6448.07,111 St & Roosevelt Ave,40.75147,-73.8557,21.0,NYC District,True,2024-10-01,2026-11-01,12128.0,6237.0,1849010133527040242
 new_york:6450.05,new_york,New York,Citi Bike,6450.05,8 Ave & W 31 St,40.7505853470215,-73.9946848154068,97.0,NYC District,True,2024-10-01,2026-11-01,251248.0,106410.0,66ddbd20-0aca-11e7-82f6-3863bb44ef7c
-new_york:6450.12,new_york,New York,Citi Bike,6450.12,8 Ave & W 33 St,40.75156757136795,-73.99376901480953,96.0,NYC District,True,2024-12-01,2026-11-01,147204.0,77266.0,66dc686c-0aca-11e7-82f6-3863bb44ef7c
+new_york:6450.12,new_york,New York,Citi Bike,6450.12,8 Ave & W 33 St,40.75156757136795,-73.99376901480953,94.0,NYC District,True,2024-12-01,2026-11-01,147204.0,77266.0,66dc686c-0aca-11e7-82f6-3863bb44ef7c
 new_york:6451.07,new_york,New York,Citi Bike,6451.07,34 Ave & 74 St,40.75297,-73.89236,25.0,NYC District,True,2024-10-01,2026-11-01,20565.0,9078.0,1834145204469569922
 new_york:6453.02,new_york,New York,Citi Bike,6453.02,34 St & 38 Ave,40.752443,-73.929737,25.0,NYC District,True,2024-10-01,2026-11-01,19902.0,9989.0,4223f276-a4d4-45e0-b914-67f5ef1e81ba
 new_york:6457.06,new_york,New York,Citi Bike,6457.06,104 St & 38 Ave,40.75138,-73.86242,22.0,NYC District,True,2024-10-01,2026-11-01,4723.0,2259.0,1828969515711812276
@@ -6095,7 +6095,7 @@ new_york:6464.08,new_york,New York,Citi Bike,6464.08,E 45 St & 3 Ave,40.75255434
 new_york:6464.09,new_york,New York,Citi Bike,6464.09,E 44 St & Lexington Ave,40.752643,-73.974996,49.0,NYC District,True,2024-10-01,2026-11-01,149426.0,66345.0,1e226f22-034f-4b99-8184-a8eaa591fbd8
 new_york:6465.04,new_york,New York,Citi Bike,6465.04,95 St & 35 Ave,40.75301,-73.87266,23.0,NYC District,True,2024-10-01,2026-11-01,6823.0,3469.0,1835244925191295588
 new_york:6468.01,new_york,New York,Citi Bike,6468.01,54 St & 37 Ave,40.75098,-73.90799,25.0,NYC District,True,2024-10-01,2026-11-01,4781.0,2559.0,5d049d4b-0736-4323-834a-1b2454bd6551
-new_york:6471.02,new_york,New York,Citi Bike,6471.02,21 St & Queens Plaza North,40.75325964,-73.94335788,19.0,NYC District,True,2024-10-01,2026-11-01,36778.0,15385.0,66dd3cb4-0aca-11e7-82f6-3863bb44ef7c
+new_york:6471.02,new_york,New York,Citi Bike,6471.02,21 St & Queens Plaza North,40.75325964,-73.94335788,35.0,NYC District,True,2024-10-01,2026-11-01,36778.0,15385.0,66dd3cb4-0aca-11e7-82f6-3863bb44ef7c
 new_york:6474.11,new_york,New York,Citi Bike,6474.11,E 40 St & 5 Ave,40.752062307,-73.9816324043,93.0,NYC District,True,2024-10-01,2026-11-01,168538.0,75638.0,66db30e0-0aca-11e7-82f6-3863bb44ef7c
 new_york:6475.07,new_york,New York,Citi Bike,6475.07,86 St & 35 Ave,40.7523,-73.88093,21.0,NYC District,True,2024-10-01,2026-11-01,11685.0,4771.0,1828968199249922252
 new_york:6483.06,new_york,New York,Citi Bike,6483.06,W 36 St & 7 Ave,40.752149,-73.989539,0.0,NYC District,True,2024-10-01,2026-11-01,99123.0,47153.0,d7c56fef-1bf9-4315-85af-8638c534b402
@@ -6368,7 +6368,7 @@ new_york:6966.04,new_york,New York,Citi Bike,6966.04,31 Ave & 14 St,40.7682,-73.
 new_york:6969.08,new_york,New York,Citi Bike,6969.08,E 66 St & Madison Ave,40.76800889305947,-73.96845281124115,37.0,NYC District,True,2024-10-01,2026-11-01,53711.0,25903.0,66de1a1f-0aca-11e7-82f6-3863bb44ef7c
 new_york:6970.02,new_york,New York,Citi Bike,6970.02,Ditmars Blvd & 102 St,40.76894,-73.86832,25.0,NYC District,True,2024-10-01,2026-11-01,5555.0,2438.0,1835250199411134468
 new_york:6978.04,new_york,New York,Citi Bike,6978.04,Ditmars Blvd & 94 St,40.7702,-73.87587,20.0,NYC District,True,2024-10-01,2026-11-01,9230.0,4422.0,1835247196073118026
-new_york:6981.16,new_york,New York,Citi Bike,6981.16,37 St & 24 Ave,40.7701477,-73.9120938,19.0,NYC District,True,2024-10-01,2026-11-01,15621.0,6957.0,0630217a-3913-47d9-9540-cf85688296a5
+new_york:6981.16,new_york,New York,Citi Bike,6981.16,37 St & 24 Ave,40.7701477,-73.9120938,18.0,NYC District,True,2024-10-01,2026-11-01,15621.0,6957.0,0630217a-3913-47d9-9540-cf85688296a5
 new_york:6986.07,new_york,New York,Citi Bike,6986.07,Columbus Ave & W 59 St,40.76931,-73.98464,44.0,NYC District,True,2024-10-01,2026-11-01,148907.0,66080.0,1937777808143497236
 new_york:6989.07,new_york,New York,Citi Bike,6989.07,31 St & Astoria Blvd,40.7699176,-73.9184057,31.0,NYC District,True,2024-10-01,2026-11-01,38220.0,18192.0,b506be9e-45d3-43d1-a262-27d8fa91e974
 new_york:6991.12,new_york,New York,Citi Bike,6991.12,E 75 St & 3 Ave,40.77112927,-73.95772297,41.0,NYC District,True,2024-10-01,2026-11-01,73798.0,33479.0,66dd3fc3-0aca-11e7-82f6-3863bb44ef7c
@@ -6560,7 +6560,7 @@ new_york:7640.04,new_york,New York,Citi Bike,7640.04,E 118 St & Madison Ave,40.8
 new_york:7642.04,new_york,New York,Citi Bike,7642.04,E 133 St & Cypress Pl,40.80262,-73.9174,19.0,NYC District,True,2024-10-01,2026-11-01,2580.0,1232.0,8ea3301f-6940-4e0f-80f0-7a3e54b2eaa5
 new_york:7643.18,new_york,New York,Citi Bike,7643.18,Adam Clayton Powell Blvd & W 115 St,40.802535,-73.9532423,22.0,NYC District,True,2024-10-01,2026-11-01,31497.0,13117.0,760ebaea-f7c7-45ad-aa3b-395d97adcf8f
 new_york:7646.04,new_york,New York,Citi Bike,7646.04,W 110 St & Amsterdam Ave,40.802692,-73.96295,45.0,NYC District,True,2024-10-01,2026-11-01,81843.0,35722.0,4d79bdb9-7c35-4d35-9f6e-3c1b849c453a
-new_york:7648.16,new_york,New York,Citi Bike,7648.16,2 Ave & E 125 St,40.802554,-73.933509,28.0,NYC District,True,2024-10-01,2026-11-01,33441.0,15416.0,bb07a569-cc74-439e-b424-916c0304f136
+new_york:7648.16,new_york,New York,Citi Bike,7648.16,2 Ave & E 125 St,40.802554,-73.933509,30.0,NYC District,True,2024-10-01,2026-11-01,33441.0,15416.0,bb07a569-cc74-439e-b424-916c0304f136
 new_york:7650.05,new_york,New York,Citi Bike,7650.05,West End Ave & W 107 St,40.8021174,-73.9681805305,31.0,NYC District,True,2024-10-01,2026-11-01,65304.0,30591.0,66de20c8-0aca-11e7-82f6-3863bb44ef7c
 new_york:7652.04,new_york,New York,Citi Bike,7652.04,Lexington Ave & E 120 St,40.8013066,-73.9398167,22.0,NYC District,True,2024-10-01,2026-11-01,22531.0,10105.0,d9bc0b3e-1af8-4cb6-a082-8ef1245ef329
 new_york:7654.04,new_york,New York,Citi Bike,7654.04,E 138 St & Willow Ave,40.804168,-73.911545,18.0,NYC District,True,2024-10-01,2026-11-01,5439.0,2705.0,de449a58-0edf-4d36-91b4-4b313576e945
@@ -6588,7 +6588,7 @@ new_york:7707.08,new_york,New York,Citi Bike,7707.08,Brook Ave & E 138 St,40.807
 new_york:7712.04,new_york,New York,Citi Bike,7712.04,Alexander Ave & E 134 St,40.807466,-73.927107,19.0,NYC District,True,2024-10-01,2026-11-01,13804.0,6262.0,9635affa-8b18-42d5-84c4-7f67ad5ef9d0
 new_york:7712.06,new_york,New York,Citi Bike,7712.06,Lincoln Ave & E 134 St,40.808484,-73.928803,17.0,NYC District,True,2024-10-01,2026-11-01,18599.0,9969.0,26568d39-db49-4354-a5c1-c81a3c856285
 new_york:7713.01,new_york,New York,Citi Bike,7713.01,W 113 St & Broadway,40.805973,-73.964928,39.0,NYC District,True,2024-10-01,2026-11-01,76531.0,34342.0,5b4a90b8-426d-4a40-a7ca-87e51d690883
-new_york:7713.11,new_york,New York,Citi Bike,7713.11,W 116 St & Broadway,40.8082,-73.9641,28.0,NYC District,True,2024-10-01,2026-11-01,65908.0,26478.0,8e631be4-1e0c-4627-a261-18f0003d0ba2
+new_york:7713.11,new_york,New York,Citi Bike,7713.11,W 116 St & Broadway,40.8082,-73.9641,42.0,NYC District,True,2024-10-01,2026-11-01,65908.0,26478.0,8e631be4-1e0c-4627-a261-18f0003d0ba2
 new_york:7716.19,new_york,New York,Citi Bike,7716.19,Lexington Ave & E 128 St,40.806414,-73.936085,24.0,NYC District,True,2024-10-01,2026-11-01,11512.0,4777.0,38975061-0d90-43a3-87c1-8905b374d5d9
 new_york:7719.13,new_york,New York,Citi Bike,7719.13,Southern Blvd & E 142 St,40.807347437082,-73.90809774398804,23.0,NYC District,True,2024-10-01,2026-11-01,4839.0,1949.0,4d674595-187c-417c-a691-676c4446c9fc
 new_york:7720.03,new_york,New York,Citi Bike,7720.03,Lenox Ave & W 126 St,40.808442,-73.9452087,50.0,NYC District,True,2024-10-01,2026-11-01,96733.0,45033.0,7e36cd9b-b271-42e5-b344-b7a3771c795e
@@ -6679,7 +6679,7 @@ new_york:7901.04,new_york,New York,Citi Bike,7901.04,Morris Ave & E 153 St,40.82
 new_york:7903.02,new_york,New York,Citi Bike,7903.02,Broadway & W 133 St,40.8190344,-73.956156,21.0,NYC District,True,2024-10-01,2026-11-01,25343.0,10684.0,a1112e04-bc50-4782-b3d6-bb5902c0e8db
 new_york:7905.05,new_york,New York,Citi Bike,7905.05,Garrison Ave & Manida St,40.818743,-73.890247,30.0,NYC District,True,2024-10-01,2026-11-01,4346.0,1768.0,81a34754-ae08-47a6-964d-4733849a8fab
 new_york:7909.07,new_york,New York,Citi Bike,7909.07,Westchester Ave & Longwood Ave,40.819701,-73.901311,23.0,NYC District,True,2024-10-01,2026-11-01,15298.0,6585.0,7cd61426-ed98-434e-9235-56ed856fead6
-new_york:7910.01,new_york,New York,Citi Bike,7910.01,Lenox Ave & W 144 St,40.819783,-73.936521,21.0,NYC District,True,2024-10-01,2026-11-01,17990.0,7891.0,fe65853e-b20a-4250-9677-2aa177283b72
+new_york:7910.01,new_york,New York,Citi Bike,7910.01,Lenox Ave & W 144 St,40.819783,-73.936521,22.0,NYC District,True,2024-10-01,2026-11-01,17990.0,7891.0,fe65853e-b20a-4250-9677-2aa177283b72
 new_york:7910.1,new_york,New York,Citi Bike,7910.1,Lenox Ave & W 146 St,40.821111,-73.935971,,,False,2024-10-01,2026-08-01,173.0,0.0,
 new_york:7910.10,new_york,New York,Citi Bike,7910.10,Lenox Ave & W 146 St,40.821111,-73.935971,24.0,NYC District,True,2024-10-01,2026-11-01,11404.0,5360.0,b0bac4ef-bb57-4598-a433-75c281170d5b
 new_york:7913.15,new_york,New York,Citi Bike,7913.15,Cauldwell Ave & E 158 St,40.81989,-73.908351,19.0,NYC District,True,2024-10-01,2026-11-01,12836.0,5268.0,19b61564-7629-41b4-80c8-1756135a5442
@@ -6751,7 +6751,7 @@ new_york:8048.04,new_york,New York,Citi Bike,8048.04,Boston Rd & E 167 St,40.828
 new_york:8049.05,new_york,New York,Citi Bike,8049.05,Edgecombe Ave & W 150 St,40.826881,-73.941427,20.0,NYC District,True,2024-10-01,2026-11-01,5744.0,2724.0,361dd964-db79-47dd-b044-eac88c735249
 new_york:8049.1,new_york,New York,Citi Bike,8049.1,Convent Ave & W 151 St,40.82831,-73.942924,,,False,2024-10-01,2026-08-01,123.0,0.0,
 new_york:8049.10,new_york,New York,Citi Bike,8049.10,Convent Ave & W 151 St,40.82831,-73.942924,24.0,NYC District,True,2024-10-01,2026-11-01,9510.0,3885.0,54df610f-0e47-4958-98ca-37bb1b1c4dca
-new_york:8052.01,new_york,New York,Citi Bike,8052.01,Webster Ave & E 166 St,40.828975,-73.911259,19.0,NYC District,True,2024-10-01,2026-11-01,5238.0,2102.0,ab29ce96-c2e8-4929-b27b-e0fe4aae17d5
+new_york:8052.01,new_york,New York,Citi Bike,8052.01,Webster Ave & E 166 St,40.828975,-73.911259,8.0,NYC District,True,2024-10-01,2026-11-01,5238.0,2102.0,ab29ce96-c2e8-4929-b27b-e0fe4aae17d5
 new_york:8052.02,new_york,New York,Citi Bike,8052.02,E 165 St & Clay Ave,40.82809,-73.91288,19.0,NYC District,True,2024-10-01,2026-11-01,9089.0,4125.0,b7c6ce96-a24d-4c1e-93ee-6f49c1adf119
 new_york:8054.04,new_york,New York,Citi Bike,8054.04,Riverside Dr & W 148 St,40.829114,-73.950426,22.0,NYC District,True,2024-10-01,2026-11-01,10723.0,4397.0,4f814d78-5d8d-458b-877e-2ca449b865be
 new_york:8057.02,new_york,New York,Citi Bike,8057.02,Grand Concourse & E 164 St,40.829608,-73.921461,22.0,NYC District,True,2024-10-01,2026-11-01,15970.0,7224.0,abc1311e-e000-4211-af9e-0cf92242711e
@@ -7160,7 +7160,7 @@ new_york:JC052,new_york,New York,Citi Bike,JC052,Liberty Light Rail,40.7112423,-
 new_york:JC053,new_york,New York,Citi Bike,JC053,Lincoln Park,40.7246050998869,-74.07840594649315,18.0,JC District,True,2025-04-01,2026-11-01,0.0,0.0,66dd5f99-0aca-11e7-82f6-3863bb44ef7c
 new_york:JC055,new_york,New York,Citi Bike,JC055,McGinley Square,40.7253399253558,-74.06762212514877,22.0,JC District,True,2024-10-01,2025-06-01,0.0,0.0,66dd6000-0aca-11e7-82f6-3863bb44ef7c
 new_york:JC057,new_york,New York,Citi Bike,JC057,Riverview Park,40.7443187,-74.0439909,18.0,JC District,True,2025-03-01,2026-11-01,0.0,0.0,66dd630c-0aca-11e7-82f6-3863bb44ef7c
-new_york:JC059,new_york,New York,Citi Bike,JC059,Heights Elevator,40.748715945380226,-74.04044330120087,18.0,JC District,True,2025-02-01,2026-10-01,0.0,0.0,66dd63de-0aca-11e7-82f6-3863bb44ef7c
+new_york:JC059,new_york,New York,Citi Bike,JC059,Heights Elevator,40.748715945380226,-74.04044330120087,17.0,JC District,True,2025-02-01,2026-10-01,0.0,0.0,66dd63de-0aca-11e7-82f6-3863bb44ef7c
 new_york:JC063,new_york,New York,Citi Bike,JC063,Jackson Square,40.71113,-74.0789,18.0,JC District,True,2025-05-01,2025-05-01,0.0,0.0,1ec24ce3-2b69-4f3a-a153-c73e583d11f3
 new_york:JC065,new_york,New York,Citi Bike,JC065,Dey St,40.737711,-74.066921,18.0,JC District,True,2024-10-01,2026-11-01,0.0,0.0,66dd650d-0aca-11e7-82f6-3863bb44ef7c
 new_york:JC066,new_york,New York,Citi Bike,JC066,Newport PATH,40.7272235,-74.0337589,18.0,JC District,True,2024-10-01,2026-11-01,0.0,0.0,66dd6721-0aca-11e7-82f6-3863bb44ef7c
@@ -7588,7 +7588,7 @@ san_francisco:SF-J14,san_francisco,San Francisco,Bay Wheels,SF-J14,Turk Blvd at 
 san_francisco:SF-J15,san_francisco,San Francisco,Bay Wheels,SF-J15,Parker Ave at McAllister St,37.77610091264586,-122.4530929327011,27.0,San Francisco,True,2024-10-01,2026-11-01,19711.0,11609.0,f2c2ba49-25e1-4493-8565-5df5af66e153
 san_francisco:SF-J16,san_francisco,San Francisco,Bay Wheels,SF-J16,Grove St at Masonic Ave,37.774804,-122.446649,31.0,San Francisco,True,2024-10-01,2026-11-01,31181.0,17847.0,e98999ee-5c3d-48b8-8735-baf6518ad915
 san_francisco:SF-J17,san_francisco,San Francisco,Bay Wheels,SF-J17,McAllister St at Baker St,37.77738752500588,-122.4419523104363,27.0,San Francisco,True,2024-11-01,2026-11-01,43393.0,26527.0,73fccaab-205c-4b1e-a547-5fb0f2a58056
-san_francisco:SF-J18,san_francisco,San Francisco,Bay Wheels,SF-J18,Grove St at Divisadero,37.77592263581494,-122.43776979087326,27.0,San Francisco,True,2024-10-01,2026-11-01,68581.0,34191.0,d533df76-e03c-4ef3-b928-968aaed45823
+san_francisco:SF-J18,san_francisco,San Francisco,Bay Wheels,SF-J18,Grove St at Divisadero,37.775858,-122.43836,27.0,San Francisco,True,2024-10-01,2026-11-01,68581.0,34191.0,d533df76-e03c-4ef3-b928-968aaed45823
 san_francisco:SF-J19,san_francisco,San Francisco,Bay Wheels,SF-J19,Alamo Square,37.77754677017323,-122.43327409029006,23.0,San Francisco,True,2024-10-01,2026-11-01,38709.0,19305.0,2b140c2a-c038-4983-9290-d801db8a13f5
 san_francisco:SF-J20,san_francisco,San Francisco,Bay Wheels,SF-J20,Webster St at Grove St,37.7770527,-122.4295585,27.0,San Francisco,True,2024-10-01,2026-11-01,28047.0,14145.0,fde4cecd-7497-4bdb-a452-0e1a755e7759
 san_francisco:SF-J21,san_francisco,San Francisco,Bay Wheels,SF-J21,Laguna St at Hayes St,37.7762475,-122.4262025,27.0,San Francisco,True,2024-10-01,2026-11-01,55647.0,28482.0,83b33e8d-bf8c-4a2a-8ee3-942834af27b4
@@ -7603,7 +7603,7 @@ san_francisco:SF-J26-2,san_francisco,San Francisco,Bay Wheels,SF-J26-2,Folsom St
 san_francisco:SF-J27,san_francisco,San Francisco,Bay Wheels,SF-J27,Bryant St at 6th St,37.77583378631289,-122.40269154310225,19.0,San Francisco,True,2024-10-01,2026-11-01,12546.0,6623.0,7d463937-ff3e-4fb2-802a-f5b7cca1159e
 san_francisco:SF-J28-2,san_francisco,San Francisco,Bay Wheels,SF-J28-2,Brannan St at 4th St,37.77793367006746,-122.3969730734825,19.0,San Francisco,True,2024-10-01,2026-11-01,30076.0,15082.0,e1242828-b89b-4d56-a78e-6a34fd7d3c00
 san_francisco:SF-J29,san_francisco,San Francisco,Bay Wheels,SF-J29,San Francisco Caltrain Station - Townsend St,37.776598,-122.395282,20.0,San Francisco,True,2024-10-01,2026-11-01,111914.0,58524.0,ea11aa7f-c070-46a4-a074-70604340efa2
-san_francisco:SF-J29-3,san_francisco,San Francisco,Bay Wheels,SF-J29-3,San Francisco Caltrain Station - King St,37.7763115,-122.394495,18.0,San Francisco,True,2024-10-01,2026-11-01,16929.0,8302.0,a7da1857-747a-4507-9d8f-2a9f95f0babf
+san_francisco:SF-J29-3,san_francisco,San Francisco,Bay Wheels,SF-J29-3,San Francisco Caltrain Station - King St,37.7763115,-122.394495,1.0,San Francisco,True,2024-10-01,2026-11-01,16929.0,8302.0,a7da1857-747a-4507-9d8f-2a9f95f0babf
 san_francisco:SF-J29-4,san_francisco,San Francisco,Bay Wheels,SF-J29-4,San Francisco Caltrain Station - 4th St,37.776454678641656,-122.3943768096982,12.0,San Francisco,True,2024-10-01,2026-11-01,37360.0,19517.0,1962925195831102292
 san_francisco:SF-J3,san_francisco,San Francisco,Bay Wheels,SF-J3,38th Ave at Balboa St,37.775522,-122.498498,18.0,San Francisco,True,2024-10-01,2026-11-01,13935.0,7246.0,bf7e294f-11cc-4b4a-9a37-036d0dc0f648
 san_francisco:SF-J30,san_francisco,San Francisco,Bay Wheels,SF-J30,3rd St at King St,37.777899,-122.391414,21.0,San Francisco,True,2024-10-01,2026-11-01,41702.0,23111.0,1926579821872118770
@@ -7666,7 +7666,7 @@ san_francisco:SF-LW27,san_francisco,San Francisco,Bay Wheels,SF-LW27,Quintara at
 san_francisco:SF-LW28,san_francisco,San Francisco,Bay Wheels,SF-LW28,Taraval St: 41st St to 40th St,37.742093,-122.498528,,,False,2024-10-01,2026-11-01,566.0,366.0,
 san_francisco:SF-LW5,san_francisco,San Francisco,Bay Wheels,SF-LW5,Taraval St at 27th Ave to 25th Ave,37.742668,-122.483427,,,False,2024-10-01,2026-11-01,453.0,317.0,
 san_francisco:SF-LW8,san_francisco,San Francisco,Bay Wheels,SF-LW8,Taraval St at 41st Ave to 40th Ave,37.742063,-122.498773,,,False,2025-10-01,2026-11-01,251.0,246.0,
-san_francisco:SF-M1,san_francisco,San Francisco,Bay Wheels,SF-M1,La Playa St at Lincoln Way,37.763874,-122.509526,22.0,San Francisco,True,2024-10-01,2026-11-01,22517.0,11298.0,1779288244570497764
+san_francisco:SF-M1,san_francisco,San Francisco,Bay Wheels,SF-M1,La Playa St at Lincoln Way,37.763874,-122.509526,23.0,San Francisco,True,2024-10-01,2026-11-01,22517.0,11298.0,1779288244570497764
 san_francisco:SF-M10,san_francisco,San Francisco,Bay Wheels,SF-M10,Funston Ave at Irving St,37.76393402521409,-122.47065067291258,27.0,San Francisco,True,2024-10-01,2026-11-01,11251.0,6021.0,ea3a94b3-f37e-4d32-afaf-e8bc1f89342f
 san_francisco:SF-M11,san_francisco,San Francisco,Bay Wheels,SF-M11,10th Ave at Irving St,37.7642245,-122.4673775,23.0,San Francisco,True,2024-10-01,2026-11-01,25994.0,14576.0,51e8e63d-0883-47e0-b280-210e0c990a49
 san_francisco:SF-M12,san_francisco,San Francisco,Bay Wheels,SF-M12,7th Ave at Irving St,37.76343361023245,-122.46406316757202,27.0,San Francisco,True,2024-10-01,2026-11-01,14538.0,7413.0,09a8c4ba-29d9-43bd-a457-34e8f741d673
@@ -7716,7 +7716,7 @@ san_francisco:SF-O22,san_francisco,San Francisco,Bay Wheels,SF-O22,Mission Playg
 san_francisco:SF-O23,san_francisco,San Francisco,Bay Wheels,SF-O23,19th St at Mission St,37.760278,-122.419074,19.0,San Francisco,True,2024-10-01,2026-11-01,38564.0,19702.0,f8b56cb7-cb70-4097-99c4-446fc29600c9
 san_francisco:SF-O24,san_francisco,San Francisco,Bay Wheels,SF-O24,Folsom St at 19th St,37.7605936,-122.4148171,19.0,San Francisco,True,2024-10-01,2026-11-01,32232.0,15373.0,aa6d4372-55f7-451a-a9ab-a546001fd8f7
 san_francisco:SF-O25-1,san_francisco,San Francisco,Bay Wheels,SF-O25-1,19th St at Florida St,37.7604469,-122.410807,19.0,San Francisco,True,2024-10-01,2026-11-01,39211.0,20148.0,fb24c862-b4cf-45e1-9008-4812aa8370fd
-san_francisco:SF-O25-2,san_francisco,San Francisco,Bay Wheels,SF-O25-2,20th St at Bryant St,37.759162,-122.4100475,15.0,San Francisco,True,2024-10-01,2026-11-01,32372.0,16322.0,b3af6593-57d4-4b9a-ba7a-b2d8051bc6b9
+san_francisco:SF-O25-2,san_francisco,San Francisco,Bay Wheels,SF-O25-2,20th St at Bryant St,37.759162,-122.4100475,4.0,San Francisco,True,2024-10-01,2026-11-01,32372.0,16322.0,b3af6593-57d4-4b9a-ba7a-b2d8051bc6b9
 san_francisco:SF-O30,san_francisco,San Francisco,Bay Wheels,SF-O30,Esprit Park,37.7616343,-122.3906477,31.0,San Francisco,True,2024-10-01,2026-11-01,40845.0,20560.0,0b596735-1b55-4aaa-8421-2ac1a39267b1
 san_francisco:SF-O30-2,san_francisco,San Francisco,Bay Wheels,SF-O30-2,Illinois St at 20th St,37.7603435,-122.387449,23.0,San Francisco,True,2024-10-01,2026-11-01,50382.0,24719.0,fa0488df-ff17-42f1-9250-5a2bef70072b
 san_francisco:SF-Outside Lands-Temp,san_francisco,San Francisco,Bay Wheels,SF-Outside Lands-Temp,Outside Lands,37.770881,-122.478815,,,False,2025-07-01,2026-10-01,5518.0,2380.0,
@@ -7781,7 +7781,7 @@ san_francisco:SF-W19-2,san_francisco,San Francisco,Bay Wheels,SF-W19-2,Arlington
 san_francisco:SF-W29,san_francisco,San Francisco,Bay Wheels,SF-W29,McKinnon Ave at 3rd St,37.73629587217104,-122.38996982574461,23.0,San Francisco,True,2024-10-01,2026-11-01,1023.0,523.0,ba3699d9-448e-4246-aa88-b7543383af4e
 san_francisco:SF-W8,san_francisco,San Francisco,Bay Wheels,SF-W8,Eucalyptus Dr at 20th Ave,37.731085,-122.476163,27.0,San Francisco,True,2024-10-01,2026-11-01,4655.0,2290.0,b32262f7-54fe-4ea7-9859-e761407169a5
 san_francisco:SF-W9,san_francisco,San Francisco,Bay Wheels,SF-W9,Junipero Serra Blvd at Ocean Ave,37.731399849565626,-122.47220239061086,23.0,San Francisco,True,2024-10-01,2026-11-01,1375.0,611.0,1933956295786795104
-san_francisco:SF-X14,san_francisco,San Francisco,Bay Wheels,SF-X14,Judson Ave at Gennessee St,37.728296112474,-122.45171263340549,27.0,San Francisco,True,2024-10-01,2026-11-01,2140.0,1024.0,f503bee7-b169-43c4-a1ef-5b3ddd859a7a
+san_francisco:SF-X14,san_francisco,San Francisco,Bay Wheels,SF-X14,Judson Ave at Gennessee St,37.728296112474,-122.45171263340549,26.0,San Francisco,True,2024-10-01,2026-11-01,2140.0,1024.0,f503bee7-b169-43c4-a1ef-5b3ddd859a7a
 san_francisco:SF-X16,san_francisco,San Francisco,Bay Wheels,SF-X16,Detroit St at Hearst Ave,37.730655429236556,-122.44430475172521,19.0,San Francisco,True,2024-10-01,2026-11-01,3252.0,1848.0,41b2200f-7915-410b-95c6-084bc4d3dee8
 san_francisco:SF-X19,san_francisco,San Francisco,Bay Wheels,SF-X19,Alemany Blvd at Silver Ave,37.73017446887281,-122.43289589881897,19.0,San Francisco,True,2024-10-01,2026-11-01,1610.0,835.0,57b62dd0-e022-47a7-ad7e-340fbe98188a
 san_francisco:SF-X29,san_francisco,San Francisco,Bay Wheels,SF-X29,Quesada Ave at 3rd St,37.73330115624441,-122.39152543799675,15.0,San Francisco,True,2024-10-01,2026-11-01,774.0,395.0,a6c2bd25-bdaf-4548-baeb-e203cfa52b3e
@@ -8353,7 +8353,7 @@ washington:31677,washington,Washington DC,Capital Bikeshare,31677,1st & L St NW,
 washington:31678,washington,Washington DC,Capital Bikeshare,31678,4th & O St SW,38.872964,-77.017585,15.0,"Washington, DC",True,2024-10-01,2026-11-01,16146.0,7465.0,9c6fb0a8-d371-433f-b52e-ca47881156b3
 washington:31680,washington,Washington DC,Capital Bikeshare,31680,Half & I St SW,38.879262,-77.011016,19.0,"Washington, DC",True,2024-11-01,2026-11-01,19872.0,9728.0,2015611830034989628
 washington:31699,washington,Washington DC,Capital Bikeshare,31699,Eastern Market Metro,38.884181,-76.995358,32.0,"Washington, DC",True,2024-10-01,2026-11-01,96080.0,45853.0,1996328198078007666
-washington:31700,washington,Washington DC,Capital Bikeshare,31700,Marion Barry Ave & Naylor Rd SE,38.861663,-76.969184,19.0,"Washington, DC",True,2024-10-01,2026-11-01,1464.0,576.0,08247ed8-1f3f-11e7-bf6b-3863bb334450
+washington:31700,washington,Washington DC,Capital Bikeshare,31700,Marion Barry Ave & Naylor Rd SE,38.861663,-76.969184,11.0,"Washington, DC",True,2024-10-01,2026-11-01,1464.0,576.0,08247ed8-1f3f-11e7-bf6b-3863bb334450
 washington:31701,washington,Washington DC,Capital Bikeshare,31701,Branch & Pennsylvania Ave SE,38.8692,-76.9599,11.0,"Washington, DC",True,2024-10-01,2026-11-01,1799.0,1020.0,0824c29d-1f3f-11e7-bf6b-3863bb334450
 washington:31702,washington,Washington DC,Capital Bikeshare,31702,Randle Circle & Minnesota Ave SE,38.878,-76.9607,11.0,"Washington, DC",True,2024-10-01,2026-11-01,1028.0,531.0,08247fe1-1f3f-11e7-bf6b-3863bb334450
 washington:31703,washington,Washington DC,Capital Bikeshare,31703,Minnesota Ave Metro/DOES,38.897063,-76.947446,11.0,"Washington, DC",True,2024-10-01,2026-11-01,2033.0,952.0,0824806c-1f3f-11e7-bf6b-3863bb334450
@@ -8405,11 +8405,11 @@ washington:31820,washington,Washington DC,Capital Bikeshare,31820,Anacostia Park
 washington:31822,washington,Washington DC,Capital Bikeshare,31822,Stanton Square SE,38.855004,-76.984512,11.0,"Washington, DC",True,2024-10-01,2026-11-01,769.0,447.0,eab74a15-a9dd-4813-a6a9-c445782f6920
 washington:31823,washington,Washington DC,Capital Bikeshare,31823,United Medical Center,38.835737,-76.983144,,,False,2024-10-01,2025-06-01,65.0,0.0,
 washington:31824,washington,Washington DC,Capital Bikeshare,31824,Valley Ave & Wheeler Rd SE,38.83664578175751,-76.99358886515256,11.0,"Washington, DC",True,2024-10-01,2026-11-01,381.0,152.0,0cabc1c7-cf6f-4afd-9242-c011b77f6330
-washington:31825,washington,Washington DC,Capital Bikeshare,31825,Fort Stanton Rec Center,38.85736903758752,-76.97768801437633,19.0,"Washington, DC",True,2024-10-01,2026-11-01,408.0,200.0,7641069c-42a6-4e3e-9769-7df51da6978d
+washington:31825,washington,Washington DC,Capital Bikeshare,31825,Fort Stanton Rec Center,38.85736903758752,-76.97768801437633,11.0,"Washington, DC",True,2024-10-01,2026-11-01,408.0,200.0,7641069c-42a6-4e3e-9769-7df51da6978d
 washington:31826,washington,Washington DC,Capital Bikeshare,31826,Minnesota Ave & R St SE,38.8693365,-76.978519,11.0,"Washington, DC",True,2024-10-01,2026-11-01,1463.0,835.0,0541e06c-642c-4f31-9f24-19bfcbb8811d
 washington:31827,washington,Washington DC,Capital Bikeshare,31827,St. Elizabeths West Campus/DHS,38.853124,-77.005174,19.0,"Washington, DC",True,2024-10-01,2026-11-01,3409.0,1399.0,8a10969e-9861-4926-bda6-f0b58a0c253d
 washington:31828,washington,Washington DC,Capital Bikeshare,31828,New Jersey Ave & H St SE,38.880760725950644,-77.00574070215225,19.0,"Washington, DC",True,2024-10-01,2026-11-01,41665.0,19704.0,2574f980-163e-4b9b-8107-6145615815b3
-washington:31829,washington,Washington DC,Capital Bikeshare,31829,16th & Bangor St SE,38.86044,-76.983585,15.0,"Washington, DC",True,2024-10-01,2026-11-01,1257.0,612.0,7c790f6e-7889-4c3c-97d6-ffd37e68bb2d
+washington:31829,washington,Washington DC,Capital Bikeshare,31829,16th & Bangor St SE,38.86044,-76.983585,11.0,"Washington, DC",True,2024-10-01,2026-11-01,1257.0,612.0,7c790f6e-7889-4c3c-97d6-ffd37e68bb2d
 washington:31830,washington,Washington DC,Capital Bikeshare,31830,South Capitol St and Southern Ave SE,38.821563,-77.001095,11.0,"Washington, DC",True,2024-10-01,2026-11-01,893.0,307.0,9973e0f4-23dd-4b50-9ef4-8408fa8a1105
 washington:31831,washington,Washington DC,Capital Bikeshare,31831,25th & S St SE,38.868356,-76.970997,12.0,,True,2024-10-01,2026-11-01,1205.0,568.0,1936549598369980886
 washington:31900,washington,Washington DC,Capital Bikeshare,31900,Langston Blvd & N Woodstock St,38.898301,-77.118009,19.0,"Arlington, VA",True,2024-10-01,2026-11-01,5119.0,2410.0,082614e4-1f3f-11e7-bf6b-3863bb334450
@@ -8500,7 +8500,7 @@ washington:32001,washington,Washington DC,Capital Bikeshare,32001,Fenton St & Ne
 washington:32002,washington,Washington DC,Capital Bikeshare,32002,Bethesda Ave & Arlington Rd,38.981103,-77.097426,19.0,"Montgomery County, MD (South)",True,2024-10-01,2026-11-01,6101.0,2493.0,0825738d-1f3f-11e7-bf6b-3863bb334450
 washington:32003,washington,Washington DC,Capital Bikeshare,32003,Montgomery Ave & Waverly St,38.983838,-77.09221,11.0,"Montgomery County, MD (South)",True,2024-10-01,2026-11-01,2662.0,1180.0,0825756e-1f3f-11e7-bf6b-3863bb334450
 washington:32005,washington,Washington DC,Capital Bikeshare,32005,Traville Gateway Dr & Gudelsky Dr,39.093783,-77.202501,19.0,"Montgomery County, MD (North)",True,2024-10-01,2026-11-01,410.0,243.0,08257f71-1f3f-11e7-bf6b-3863bb334450
-washington:32006,washington,Washington DC,Capital Bikeshare,32006,13th St & Eastern Ave,38.987,-77.029417,14.0,"Montgomery County, MD (South)",True,2024-10-01,2026-11-01,2294.0,1061.0,08254ebb-1f3f-11e7-bf6b-3863bb334450
+washington:32006,washington,Washington DC,Capital Bikeshare,32006,13th St & Eastern Ave,38.987,-77.029417,15.0,"Montgomery County, MD (South)",True,2024-10-01,2026-11-01,2294.0,1061.0,08254ebb-1f3f-11e7-bf6b-3863bb334450
 washington:32008,washington,Washington DC,Capital Bikeshare,32008,Cordell & Norfolk Ave,38.98954,-77.098029,11.0,"Montgomery County, MD (South)",True,2024-10-01,2026-11-01,3228.0,1215.0,08258395-1f3f-11e7-bf6b-3863bb334450
 washington:32009,washington,Washington DC,Capital Bikeshare,32009,Frederick Ave & Horners Ln,39.094772,-77.145213,9.0,"Montgomery County, MD (North)",True,2024-10-01,2026-11-01,354.0,174.0,08258475-1f3f-11e7-bf6b-3863bb334450
 washington:32011,washington,Washington DC,Capital Bikeshare,32011,Maple & Ritchie Ave,38.983627,-77.006311,19.0,"Montgomery County, MD (South)",True,2024-10-01,2026-11-01,1928.0,971.0,08258785-1f3f-11e7-bf6b-3863bb334450
