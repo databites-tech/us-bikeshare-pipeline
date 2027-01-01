@@ -3518,7 +3518,7 @@ new_york:7790.04,new_york,New York,Lenox Ave & W 133 St,40.81296,-73.941878,0.0,
 new_york:7793.02,new_york,New York,E 149 St & Eagle Ave,40.814046,-73.91186,19.0,2756,63,4233,shrank,10.356,-8.314
 new_york:7795.09,new_york,New York,Frederick Douglass Blvd & W 129 St,40.8125511,-73.9492286,26.0,11688,70,12320,shrank,7.213,-8.48
 new_york:7798.02,new_york,New York,Willis Ave & E 143 St,40.812299,-73.92037,23.0,4134,23,4258,shrank,9.64,-8.508
-new_york:7800.03,new_york,New York,Amsterdam Ave & W 125 St,40.813358,-73.956461,38.0,13559,0,12444,grew,6.605,-8.39
+new_york:7800.03,new_york,New York,Amsterdam Ave & W 125 St,40.813358,-73.956461,39.0,13559,0,12444,grew,6.605,-8.39
 new_york:7803.02,new_york,New York,E 138 St & Park Ave,40.81263616769319,-73.92924964427948,21.0,9208,41,7546,grew,8.893,-8.47
 new_york:7803.08,new_york,New York,E 138 St & Grand Concourse,40.813224,-73.930605,21.0,3567,66,3179,grew,8.779,-8.405
 new_york:7807.04,new_york,New York,Beck St & Leggett Ave,40.815077,-73.899939,20.0,4748,39,4177,grew,11.358,-8.199
@@ -3715,7 +3715,7 @@ new_york:8205.05,new_york,New York,3 Ave & E 172 St,40.839586,-73.900277,19.0,46
 new_york:8206.17,new_york,New York,Amsterdam Ave & W 167 St,40.839443,-73.937044,23.0,5391,-285,6245,shrank,8.238,-5.495
 new_york:8209.01,new_york,New York,Morris Ave & E 171 St,40.83899,-73.9109,21.0,2123,-31,2257,shrank,10.437,-5.545
 new_york:8210.01,new_york,New York,W 163 St & Riverside Dr,40.839278,-73.945446,19.0,2241,24,2551,shrank,7.531,-5.513
-new_york:8212.01,new_york,New York,Boston Rd & West Farms Rd,40.83998,-73.8806,24.0,6593,41,5616,grew,12.985,-5.435
+new_york:8212.01,new_york,New York,Boston Rd & West Farms Rd,40.83998,-73.8806,25.0,6593,41,5616,grew,12.985,-5.435
 new_york:8213.01,new_york,New York,Plaza Dr & W 170 St,40.840484,-73.917946,30.0,14608,-35,14347,grew,9.844,-5.379
 new_york:8216.02,new_york,New York,Waterloo Pl & Crotona Park East,40.839194,-73.888587,19.0,1723,32,1673,grew,12.313,-5.522
 new_york:8218.04,new_york,New York,Ogden Ave & Merriam Ave,40.839142,-73.925961,19.0,2783,18,3977,shrank,9.17,-5.528
@@ -4780,7 +4780,7 @@ washington:31216,washington,Washington DC,14th St & New York Ave NW,38.899632,-7
 washington:31217,washington,Washington DC,USDA / 12th & C St SW,38.886291,-77.028292,39.0,7726,215,6843,grew,32.446,-24.913
 washington:31218,washington,Washington DC,L'Enfant Plaza / 7th & C St SW,38.886266,-77.022241,15.0,10370,71,11443,shrank,32.969,-24.915
 washington:31219,washington,Washington DC,10th St & Constitution Ave NW,38.893028,-77.026013,47.0,12036,110,12259,shrank,32.643,-24.165
-washington:31220,washington,Washington DC,21st & E St NW,38.8961140441491,-77.04661488533019,14.0,9502,181,9168,grew,30.863,-23.822
+washington:31220,washington,Washington DC,21st & E St NW,38.8961140441491,-77.04661488533019,15.0,9502,181,9168,grew,30.863,-23.822
 washington:31221,washington,Washington DC,18th & M St NW,38.90506687455313,-77.04177886247635,27.0,13639,334,14470,shrank,31.281,-22.829
 washington:31222,washington,Washington DC,15th St & New York Ave NW,38.89903234416315,-77.03335404396057,23.0,11173,755,11823,shrank,32.009,-23.498
 washington:31223,washington,Washington DC,Convention Center / 7th & M St NW,38.905737,-77.02227,27.0,16889,51,19509,shrank,32.966,-22.754

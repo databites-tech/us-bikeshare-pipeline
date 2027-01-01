@@ -6624,7 +6624,7 @@ new_york:7790.04,new_york,New York,Citi Bike,7790.04,Lenox Ave & W 133 St,40.812
 new_york:7793.02,new_york,New York,Citi Bike,7793.02,E 149 St & Eagle Ave,40.814046,-73.91186,19.0,NYC District,True,2024-10-01,2026-11-01,7950.0,2756.0,e71d152c-c2df-4d3e-a9af-139f2529bac6
 new_york:7795.09,new_york,New York,Citi Bike,7795.09,Frederick Douglass Blvd & W 129 St,40.8125511,-73.9492286,26.0,NYC District,True,2024-10-01,2026-11-01,26131.0,11688.0,bfea6c5b-2e1a-42c5-8199-2ded6042d57b
 new_york:7798.02,new_york,New York,Citi Bike,7798.02,Willis Ave & E 143 St,40.812299,-73.92037,23.0,NYC District,True,2024-10-01,2026-11-01,9557.0,4134.0,7c42f9fc-d280-4841-ad96-e3cc53ee3759
-new_york:7800.03,new_york,New York,Citi Bike,7800.03,Amsterdam Ave & W 125 St,40.813358,-73.956461,38.0,NYC District,True,2024-10-01,2026-11-01,28583.0,13559.0,7f8cb36a-2bf4-4d57-afbd-331310f25355
+new_york:7800.03,new_york,New York,Citi Bike,7800.03,Amsterdam Ave & W 125 St,40.813358,-73.956461,39.0,NYC District,True,2024-10-01,2026-11-01,28583.0,13559.0,7f8cb36a-2bf4-4d57-afbd-331310f25355
 new_york:7803.02,new_york,New York,Citi Bike,7803.02,E 138 St & Park Ave,40.81263616769319,-73.92924964427948,21.0,NYC District,True,2024-10-01,2026-11-01,18257.0,9208.0,f3782e27-c49a-4ee9-b188-0c13cad54688
 new_york:7803.08,new_york,New York,Citi Bike,7803.08,E 138 St & Grand Concourse,40.813224,-73.930605,21.0,NYC District,True,2024-10-01,2026-11-01,7305.0,3567.0,38bb1218-0a9e-41d9-b2ef-25c8626dac29
 new_york:7807.04,new_york,New York,Citi Bike,7807.04,Beck St & Leggett Ave,40.815077,-73.899939,20.0,NYC District,True,2024-10-01,2026-11-01,9671.0,4748.0,c0a3b8fe-ba64-4cbb-b010-f760998d6c3a
@@ -6834,7 +6834,7 @@ new_york:8205.05,new_york,New York,Citi Bike,8205.05,3 Ave & E 172 St,40.839586,
 new_york:8206.17,new_york,New York,Citi Bike,8206.17,Amsterdam Ave & W 167 St,40.839443,-73.937044,23.0,NYC District,True,2024-10-01,2026-11-01,12838.0,5391.0,5adcaaaf-5386-441d-827c-8d65c4f4405e
 new_york:8209.01,new_york,New York,Citi Bike,8209.01,Morris Ave & E 171 St,40.83899,-73.9109,21.0,NYC District,True,2024-10-01,2026-11-01,4888.0,2123.0,b4b5824b-3c23-44b7-92a3-cec6a54583a0
 new_york:8210.01,new_york,New York,Citi Bike,8210.01,W 163 St & Riverside Dr,40.839278,-73.945446,19.0,NYC District,True,2024-10-01,2026-11-01,5267.0,2241.0,59af018a-2ee9-489a-b445-bb6fba9c1119
-new_york:8212.01,new_york,New York,Citi Bike,8212.01,Boston Rd & West Farms Rd,40.83998,-73.8806,24.0,NYC District,True,2024-10-01,2026-11-01,13839.0,6593.0,1862787688044743624
+new_york:8212.01,new_york,New York,Citi Bike,8212.01,Boston Rd & West Farms Rd,40.83998,-73.8806,25.0,NYC District,True,2024-10-01,2026-11-01,13839.0,6593.0,1862787688044743624
 new_york:8213.01,new_york,New York,Citi Bike,8213.01,Plaza Dr & W 170 St,40.840484,-73.917946,30.0,NYC District,True,2024-10-01,2026-11-01,32486.0,14608.0,dfe2c398-ff5c-4a8d-83c8-fa18801540d8
 new_york:8216.02,new_york,New York,Citi Bike,8216.02,Waterloo Pl & Crotona Park East,40.839194,-73.888587,19.0,NYC District,True,2024-10-01,2026-11-01,3908.0,1723.0,55146e49-9bc4-4f13-bdf7-25422342b638
 new_york:8218.04,new_york,New York,Citi Bike,8218.04,Ogden Ave & Merriam Ave,40.839142,-73.925961,19.0,NYC District,True,2024-10-01,2026-11-01,7446.0,2783.0,595cf79f-7783-4373-b3d5-775bcf76033b
@@ -8061,7 +8061,7 @@ washington:31216,washington,Washington DC,Capital Bikeshare,31216,14th St & New 
 washington:31217,washington,Washington DC,Capital Bikeshare,31217,USDA / 12th & C St SW,38.886291,-77.028292,39.0,"Washington, DC",True,2024-10-01,2026-11-01,15530.0,7726.0,08249b7f-1f3f-11e7-bf6b-3863bb334450
 washington:31218,washington,Washington DC,Capital Bikeshare,31218,L'Enfant Plaza / 7th & C St SW,38.886266,-77.022241,15.0,"Washington, DC",True,2024-10-01,2026-11-01,24070.0,10370.0,08249d44-1f3f-11e7-bf6b-3863bb334450
 washington:31219,washington,Washington DC,Capital Bikeshare,31219,10th St & Constitution Ave NW,38.893028,-77.026013,47.0,"Washington, DC",True,2024-10-01,2026-11-01,26655.0,12036.0,08249dad-1f3f-11e7-bf6b-3863bb334450
-washington:31220,washington,Washington DC,Capital Bikeshare,31220,21st & E St NW,38.8961140441491,-77.04661488533019,14.0,"Washington, DC",True,2024-10-01,2026-11-01,20330.0,9502.0,08249cd3-1f3f-11e7-bf6b-3863bb334450
+washington:31220,washington,Washington DC,Capital Bikeshare,31220,21st & E St NW,38.8961140441491,-77.04661488533019,15.0,"Washington, DC",True,2024-10-01,2026-11-01,20330.0,9502.0,08249cd3-1f3f-11e7-bf6b-3863bb334450
 washington:31221,washington,Washington DC,Capital Bikeshare,31221,18th & M St NW,38.90506687455313,-77.04177886247635,27.0,"Washington, DC",True,2024-10-01,2026-11-01,31009.0,13639.0,08249ef2-1f3f-11e7-bf6b-3863bb334450
 washington:31222,washington,Washington DC,Capital Bikeshare,31222,15th St & New York Ave NW,38.89903234416315,-77.03335404396057,23.0,"Washington, DC",True,2024-10-01,2026-11-01,25327.0,11173.0,0824a43b-1f3f-11e7-bf6b-3863bb334450
 washington:31223,washington,Washington DC,Capital Bikeshare,31223,Convention Center / 7th & M St NW,38.905737,-77.02227,27.0,"Washington, DC",True,2024-10-01,2026-11-01,40243.0,16889.0,0824a4ce-1f3f-11e7-bf6b-3863bb334450
